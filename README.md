@@ -2,50 +2,61 @@
 
 # Road to KAUST
 
-**Every route into KAUST, with official sources and verified dates.**
+**Every open route into KAUST, with official apply links and verified deadlines.**
 
 Admission, funding, internships and research visits at King Abdullah University of Science and Technology (Thuwal, Saudi Arabia), compiled for applicants in machine learning, computer science and engineering, with particular attention to candidates from the MENA region and Africa.
 
 ![Last checked](https://img.shields.io/badge/last%20checked-1%20Dec%202026-brightgreen)
+![Open now](https://img.shields.io/badge/open%20now-4%20routes-success)
 ![Sources](https://img.shields.io/badge/sources-official%20only-blue)
 ![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 ![Stars](https://img.shields.io/github/stars/Molkaat/road-to-kaust?style=social)
 
-**[VSRP Internship](programs/vsrp.md)** · **[MS / PhD](programs/graduate.md)** · **[Visiting Student](programs/visiting-student.md)** · **[Schools & Camps](programs/schools-and-camps.md)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)**
+**[Open applications](#-open-applications)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
 
 </div>
 
 ---
 
-> ### ⏰ Next deadline
+> ### ⏰ Closing next
 > **Fall 2027 graduate applications (MS, MS/PhD, PhD) close 3 January 2027.**
-> Round 2 opened 28 September 2026. Decisions 25 February 2027. Semester starts 29 August 2027.
+> Opened 28 September 2026 · Decisions 25 February 2027 · Semester starts 29 August 2027
 
 ---
 
-## Contents
+## 📋 Open applications
 
-- [The four doors](#the-four-doors)
-- [Key dates](#key-dates)
-- [Six things people get wrong](#six-things-people-get-wrong)
-- [Repository structure](#repository-structure)
-- [How this repo is maintained](#how-this-repo-is-maintained)
-- [Contributing](#contributing)
-- [Disclaimer](#disclaimer)
+🟢 open now · 🟡 not yet open or dates unannounced · 🔴 closed
+
+| Program | Level | Type | Deadline | Status | Apply |
+|---|---|---|---|---|---|
+| **MS, Fall 2027** | Bachelor's holders | Fully funded degree, 1.5 to 2 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
+| **MS/PhD, Fall 2027** | Bachelor's holders | Fully funded degree, 5.5 to 6 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
+| **PhD, Fall 2027** | Master's holders | Fully funded degree, 4 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
+| **VSRP internship** | 3rd / 4th yr bachelor's, master's | Paid internship, 2 to 6 months | Rolling, all year | 🟢 Open | [124 projects](https://admissions.kaust.edu.sa/internship/search) |
+| **CEMSE Visiting Student** | Undergrad and grad | Research visit, up to 6 months | Rolling, email a professor | 🟢 Open | [Faculty areas](https://cemse.kaust.edu.sa/node/7003) |
+| **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week school | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
+| **Photonics Summer Camp (PSC)** | Not stated | 4-week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
+| **MenaML 2027** | Students, professionals in ML | 1-week school, Istanbul, 29 Jun to 4 Jul 2027 | Not announced | 🟡 Watch | [mena.ml](https://www.mena.ml) |
+| **Microelectronics Winter Camp 2027** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp, 4 Jan to 11 Feb 2027 | Under review | 🔴 Closed, reopens ~Sep | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
+| **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
+| **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
+
+**Last verified: 1 December 2026.** Something stale? [Open an issue](../../issues/new/choose).
 
 ---
 
 ## The four doors
 
-Most of the confusion comes from assuming there is one way in. There are four.
+The table above collapses into four kinds of entry. Read the one that fits you.
 
-| # | Route | Who it is for | Funding | Deadline | Details |
-|---|---|---|---|---|---|
-| 1 | **VSRP internship** | 3rd / 4th year bachelor's and master's students in STEM, GPA 3.5+ | Fully funded, USD 1,000/month, flights, housing | Rolling, all year | [programs/vsrp.md](programs/vsrp.md) |
-| 2 | **MS / MS-PhD / PhD** | Bachelor's or master's holders, GPA 3.0+ | KAUST Fellowship, automatic on admission | **3 Jan 2027** (Fall 2027) | [programs/graduate.md](programs/graduate.md) |
-| 3 | **Visiting Student** | Undergrad and grad, flexible length | Depends on the faculty mentor | Rolling, you email a professor | [programs/visiting-student.md](programs/visiting-student.md) |
-| 4 | **Schools and camps** | Varies by program | Usually fully sponsored | Varies | [programs/schools-and-camps.md](programs/schools-and-camps.md) |
+| # | Route | Who it is for | Funding | Full detail |
+|---|---|---|---|---|
+| 1 | **VSRP internship** | 3rd / 4th year bachelor's and master's students in STEM, GPA 3.5+ | USD 1,000/month, flights, housing, insurance | [programs/vsrp.md](programs/vsrp.md) |
+| 2 | **MS / MS-PhD / PhD** | Bachelor's or master's holders, GPA 3.0+ | KAUST Fellowship, automatic on admission | [programs/graduate.md](programs/graduate.md) |
+| 3 | **Visiting Student** | Undergrad and grad, flexible length | Depends on the faculty mentor | [programs/visiting-student.md](programs/visiting-student.md) |
+| 4 | **Schools and camps** | Varies by program | Usually fully sponsored | [programs/schools-and-camps.md](programs/schools-and-camps.md) |
 
 For AI, computer science, electrical engineering, applied mathematics and statistics, the relevant division is **CEMSE**: https://cemse.kaust.edu.sa
 
@@ -60,8 +71,6 @@ For AI, computer science, electrical engineering, applied mathematics and statis
 | VSRP internship | Internship | always open | none, rolling | no fixed schedule | flexible, 2 to 6 months |
 
 Source: [KAUST admission timelines](https://admissions.kaust.edu.sa/how-to-apply/admission-timelines). KAUST states these dates are tentative and can change with application volume.
-
-**Last checked: 1 December 2026.**
 
 ---
 

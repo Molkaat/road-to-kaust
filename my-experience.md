@@ -21,9 +21,9 @@ A week of serious machine learning, not a networking event with lectures attache
 
 ## The research challenge
 
-The school ran a research challenge on **Arabic NLP**. My team, **HalluHunters**, worked on **hallucination detection in Arabic language models** and built and analysed an Arabic hallucination dataset, published on Hugging Face.
+The school ran a research challenge on **Arabic NLP**. My team, **HalluHunters**, worked on **hallucination detection in Arabic language models** and built and analysed an Arabic hallucination dataset, published on Hugging Face:
 
-> TODO: paste the Hugging Face dataset link here.
+**[Molkaatb/Mushroom-hunting](https://huggingface.co/datasets/Molkaatb/Mushroom-hunting)**
 
 This is worth knowing before you apply: there is a competitive research component, so arriving with practical experience in the region's languages and data is an advantage.
 
@@ -52,13 +52,7 @@ If you hold a different passport or live elsewhere, my experience tells you noth
 
 ## Talking to KAUST faculty on campus
 
-KAUST ran recruitment and Q&A sessions during the week and shared the application links directly. That is where the material behind this repo came from.
-
-> TODO: which conversations were useful and how you approached people, in two or three lines.
-
-## Still to add
-
-- **The application I sent.** How I framed my research and what I emphasised, as a reference example rather than a template to copy
+KAUST ran recruitment and Q&A sessions during the week and shared the application links directly. That is where the material behind this repo came from, and it is the practical reason to attend an event on campus rather than only applying online.
 
 ## One honest limitation
 
