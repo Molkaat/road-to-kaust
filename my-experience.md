@@ -1,0 +1,65 @@
+# Firsthand notes
+
+Every other file in this repo is sourced from official KAUST pages. **This file is first-person observation, not official information, and should be read as one participant's account.**
+
+## Context
+
+I attended the **MenaML Winter School** at KAUST, 24 to 29 January 2026, the second edition of the school and the first hosted at KAUST. I am a PhD researcher at IETR, Universite de Rennes, working on generative models for semantic communication. I have not been a KAUST student or employee.
+
+## How selective it was
+
+Around **2,300 applications for roughly 300 places** in the 2026 edition. Participants came from all over the world, not only the MENA region.
+
+## What the week was actually like
+
+A week of serious machine learning, not a networking event with lectures attached.
+
+- **Instructors** came from Google DeepMind, QCRI, InstaDeep and KAUST
+- **Lectures were dense.** Come with a real ML background or you will spend the week catching up
+- **Labs were hands-on**, not demos you watch
+- **The conversations at dinner were sometimes better than both.** The unstructured time is where the week pays off, so do not spend it in your room
+
+## The research challenge
+
+The school ran a research challenge on **Arabic NLP**. My team, **HalluHunters**, worked on **hallucination detection in Arabic language models** and built and analysed an Arabic hallucination dataset, published on Hugging Face.
+
+> TODO: paste the Hugging Face dataset link here.
+
+This is worth knowing before you apply: there is a competitive research component, so arriving with practical experience in the region's languages and data is an advantage.
+
+## What I took away
+
+**Talent is widespread. Opportunity is not.** The researchers and engineers there were doing remarkable work on problems that Western ML rarely considers, and the gap between them and better-known labs was access, not ability. That is the reason this repo exists.
+
+## What it cost me
+
+**MenaML covered the two expensive things:** accommodation on the KAUST campus, free, and the flight tickets.
+
+That is worth stating plainly, because the assumption that a week in Saudi Arabia is financially out of reach stops people from applying. For the 2026 edition it was not.
+
+## The visa, as a Tunisian passport holder living in France
+
+**I handled the visa myself. The organisers did not do it for me.** I applied for the **tourist e-visa** online and it was straightforward. I hold a Tunisian passport and a French residence permit.
+
+What you should know before assuming this applies to you:
+
+- The only official portal is **https://visa.visitsaudi.com**. Many third-party sites look official and charge two or three times the real fee. Use the official one
+- The tourist e-visa is a **multiple-entry visa valid one year**, with stays up to 90 days
+- **Eligibility is by nationality**, with a list of eligible countries, and for some applicants it depends on holding residency in an eligible country under a listed professional category. Check the current list on the portal before you plan anything, because the rules change
+- The tourist e-visa permits tourism, events and family visits. It does **not** permit employment or study. It worked for a one-week school. It is **not** the route for a VSRP internship or a degree program, where KAUST handles your visa as part of onboarding
+
+If you hold a different passport or live elsewhere, my experience tells you nothing about your case. Check the portal.
+
+## Talking to KAUST faculty on campus
+
+KAUST ran recruitment and Q&A sessions during the week and shared the application links directly. That is where the material behind this repo came from.
+
+> TODO: which conversations were useful and how you approached people, in two or three lines.
+
+## Still to add
+
+- **The application I sent.** How I framed my research and what I emphasised, as a reference example rather than a template to copy
+
+## One honest limitation
+
+I reached KAUST through a one-week school, not through an internship or a degree program. For the lived experience of VSRP or a PhD there, find someone who did it. If that is you, [open an issue](../../issues/new/choose) and your account will be added with credit.

@@ -1,0 +1,66 @@
+# FAQ
+
+Common questions about applying to KAUST, each answered with its official source.
+**Last checked: 1 December 2026.**
+
+---
+
+**Do I need to find a professor to accept me before I apply?**
+No, not for the degree programs. You can list faculty you would like to work with, and faculty may contact qualified candidates. For the short **Visiting Student** route it is the opposite: you email a professor directly.
+Source: https://admissions.kaust.edu.sa/info-and-contact/faqs
+
+**Is there a separate scholarship I apply for?**
+No. All admitted MS and PhD students automatically receive the KAUST Fellowship. The terms are in your offer letter. Students with external sponsorship or another full scholarship with a monthly stipend may not be eligible.
+Source: https://admissions.kaust.edu.sa/info-and-contact/faqs
+
+**What does the Fellowship cover?**
+Full tuition and bench fees, on-campus accommodation, health insurance, relocation support, and a living allowance. KAUST says students spend about USD 1,320 per month on average and the stipend more than covers it.
+
+**How much is the stipend exactly?**
+The official admissions pages do not publish a figure. Press coverage of the 2027 intake reports USD 20,000/year for MS and USD 25,000 to 30,000/year for PhD. Treat those as indicative and confirm in your offer letter.
+
+**Does it cost anything to apply?**
+No. There is no application fee.
+
+**Do I need the GRE?**
+No. The GRE and PGAT are both optional. A strong score can help but is not required. GRE scores are valid 5 years.
+
+**What GPA do I need?**
+Minimum 3.0 on a 4-point scale. In practice, about 90% of admitted applicants are above 3.3 and 75% are above 3.5. For the VSRP internship the stated minimum is higher, 3.5.
+Source: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
+
+**Can I apply without an English test score?**
+Yes, you can submit the application, but you must meet the minimum before you enrol. KAUST does not waive the requirement and the Fellowship does not cover the test cost.
+
+**Is Duolingo accepted?**
+For **Visiting Student** applicants, yes. For the **degree programs**, no. Also not accepted for degrees: Medium of Instruction certificates, TOEFL MyBest scores, and IELTS One Skill Retake results.
+
+**My degree was taught in English. Do I still need the test?**
+Usually yes. The waiver applies to in-person degrees from accredited institutions in the US, Canada, UK, Ireland, Australia or New Zealand, or a previous degree from KAUST's Thuwal campus. Distance learning, branch campuses and joint programs do not qualify.
+
+**How many recommendation letters?**
+Three referees for the graduate application. They submit directly through the system, you do not upload letters, and references are due within 7 calendar days of the deadline. For the VSRP internship it is one letter, from a faculty member at your current institution.
+
+**How long is the statement of purpose?**
+About 750 words for the graduate application.
+
+**Can I apply to two programs to improve my chances?**
+No. One application at a time, and one program per year. If you are not admitted you can reapply the next year.
+
+**I have a bachelor's and I want a PhD. What do I apply to?**
+MS/PhD, the combined pathway, around 5.5 to 6 years. You continue to the PhD without reapplying if you meet the progression requirements. The standalone PhD requires a relevant master's degree.
+
+**Can PhD students do an internship there?**
+Not through VSRP, which excludes PhD candidates, current KAUST students and KAUST alumni. The CEMSE visiting student route, where you email a professor, is the one to try.
+
+**Is KAUST in Riyadh or Jeddah?**
+Neither. It is in **Thuwal**, on the Red Sea coast, about an hour from Jeddah's international airport. It is a self-contained campus town, not a city university.
+
+**Do I need to speak Arabic?**
+No. Teaching and research are in English. KAUST reports 120+ nationalities on campus.
+
+**Is MenaML at KAUST again in 2027?**
+No. The 2027 edition is at Koc University in Istanbul, 29 June to 4 July 2027. The 2026 edition was the one at KAUST.
+
+**How hard is it to get into MenaML?**
+The 2026 edition had about 2,300 applications for roughly 300 places.
