@@ -21,9 +21,9 @@ A week of serious machine learning, not a networking event with lectures attache
 
 ## The research challenge
 
-The school ran a research challenge on **Arabic NLP**. My team, **HalluHunters**, worked on **hallucination detection in Arabic language models** and built and analysed an Arabic hallucination dataset, published on Hugging Face:
+The school ran a research challenge, the **Mushroom Hunting Challenge**, on hallucination in Arabic language models. My team, **HalluHunters**, built and analysed an Arabic hallucination dataset, published on Hugging Face:
 
-**[Molkaatb/Mushroom-hunting](https://huggingface.co/datasets/Molkaatb/Mushroom-hunting)**
+**[Molkaatb/Mushroom-hunting](https://huggingface.co/datasets/Molkaatb/Mushroom-hunting)** · over 1,100 Arabic prompts designed to trigger hallucinations in LLMs, each paired with a factually correct reference answer
 
 This is worth knowing before you apply: there is a competitive research component, so arriving with practical experience in the region's languages and data is an advantage.
 
