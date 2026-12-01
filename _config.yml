@@ -19,6 +19,14 @@ relative_links:
   enabled: true
   collections: false
 
+# Apply the theme layout to every page. Without this, Jekyll converts the
+# markdown but serves it without the theme's stylesheet, so pages look unstyled.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
 exclude:
   - .github/
   - "*.zip"
