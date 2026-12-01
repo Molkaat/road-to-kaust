@@ -8,14 +8,14 @@
 
 ## MenaML Winter School
 
-The MENA Machine Learning school. Non-profit, organised by volunteers from **Google DeepMind** and **QCRI** (Qatar Computing Research Institute), sponsored mainly by Google and Google DeepMind. A different host city each year.
+The MENA Machine Learning school, a non-profit that moves to a different host city each year. Organised by researchers from **QCRI** (Qatar Computing Research Institute, HBKU) and **Google DeepMind**. The 2026 edition was hosted by KAUST in collaboration with Saudi Arabia's **Ministry of Communications and Information Technology (MCIT)** as strategic partner, with representatives from 16 international institutions taking part.
 
 - Official site: https://www.mena.ml
 - Contact: contact@mena.ml
 
 | Edition | When | Where |
 |---|---|---|
-| 2025, 1st | March 2025 | QCRI / HBKU, Doha, Qatar |
+| 2025, 1st | 2025, month not published on the official pages | QCRI / HBKU, Doha, Qatar |
 | 2026, 2nd | 24 to 29 January 2026 | **KAUST, Thuwal, Saudi Arabia** |
 | **2027, 3rd** | **29 June to 4 July 2027** | **Koc University, Istanbul, Turkiye** |
 
@@ -23,7 +23,7 @@ The MENA Machine Learning school. Non-profit, organised by volunteers from **Goo
 
 **Who it is for:** students and professionals with a background in machine learning. Open worldwide, with a special focus on MENA candidates. Format is keynotes, lectures and hands-on coding labs.
 
-**How competitive:** the 2026 edition received around **2,300 applications and selected about 300 people**.
+**How competitive:** for the 2026 edition, [KAUST reports](https://www.kaust.edu.sa/news/kaust-collaboration-mcit-mena-machine-learning-winter-school) that **300 researchers were selected from more than 2,300 applicants**, through a nomination process based on scientific merit and research capability. That is roughly a **13% acceptance rate**.
 
 Application dates for 2027 are not yet published on the site. Watch https://www.mena.ml and the mailing list.
 
@@ -37,12 +37,14 @@ Run by the CEMSE division: https://cemse.kaust.edu.sa/node/7003
 
 | Program | Length | Who | Notes |
 |---|---|---|---|
-| **Microelectronics Winter Camp (MEWC)** | 6 weeks | Senior undergraduates, master's students and recent graduates in ECE or related fields, **GPA 3.5+** | **2027 edition: 4 Jan to 11 Feb 2027, applications already under review.** Expect the next window to open around September. Fully sponsored: stipend, free on-campus accommodation, visa and logistics support. Package is CV, transcripts in English, passport copy, plus interviews with faculty. https://cemse.kaust.edu.sa/microelectronicscamp |
+| **Microelectronics Winter Camp (MEWC)** | 6 weeks | Bachelor's students in at least their penultimate year, bachelor's graduates, or master's students in electrical engineering, physics, mathematics, materials science, bioengineering or related fields. Successful candidates typically have **GPA above 3.50**. TOEFL iBT 79 or IELTS 6.0 recommended | **2027 edition: 4 Jan to 11 Feb 2027, applications already under review.** Expect the next window to open around September. Fully sponsored: stipend, free on-campus accommodation, visa and logistics support. Package is CV, transcripts in English, passport copy, and interviews with faculty; a faculty recommendation may be required. [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
 | **Photonics Summer Camp (PSC)** | 4 weeks | Not stated on the page | Hands-on photonics research projects |
 | **Applied Mathematics School (AMS)** | 1 week | Undergraduate and master's students | Introduction to applied maths and computational science research |
 | **Saudi Summer Internship (SSI)** | 6 to 10 weeks | **Saudi students and recent graduates only** | Not open to international applicants |
 
-MEWC explicitly excludes current KAUST students, KAUST alumni, and anyone in or holding a PhD.
+MEWC explicitly excludes currently enrolled KAUST students, KAUST alumni, and anyone currently in or already holding a PhD.
+
+> ⚠️ **Careful with the MEWC application page.** The [apply page](https://cemse.kaust.edu.sa/microelectronicscamp/apply) still displays a deadline of 1 October 2019, which is clearly out of date. Treat the [main program page](https://cemse.kaust.edu.sa/microelectronicscamp) as the current source and contact the division rather than trusting the date on the apply page. Checked 1 December 2026.
 
 ---
 

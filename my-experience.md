@@ -8,7 +8,7 @@ I attended the **MenaML Winter School** at KAUST, 24 to 29 January 2026, the sec
 
 ## How selective it was
 
-Around **2,300 applications for roughly 300 places** in the 2026 edition. Participants came from all over the world, not only the MENA region.
+KAUST reports that **300 researchers were selected from more than 2,300 applicants** for the 2026 edition, through a nomination process based on scientific merit and research capability. Participants came from all over the world, not only the MENA region.
 
 ## What the week was actually like
 

@@ -7,7 +7,7 @@
 Admission, funding, internships and research visits at King Abdullah University of Science and Technology (Thuwal, Saudi Arabia), compiled for applicants in machine learning, computer science and engineering, with particular attention to candidates from the MENA region and Africa.
 
 ![Last checked](https://img.shields.io/badge/last%20checked-1%20Dec%202026-brightgreen)
-![Open now](https://img.shields.io/badge/open%20now-4%20routes-success)
+![Open now](https://img.shields.io/badge/open%20now-5%20listings-success)
 ![Sources](https://img.shields.io/badge/sources-official%20only-blue)
 ![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)

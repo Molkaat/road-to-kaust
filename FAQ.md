@@ -32,6 +32,9 @@ Source: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
 **Can I apply without an English test score?**
 Yes, you can submit the application, but you must meet the minimum before you enrol. KAUST does not waive the requirement and the Fellowship does not cover the test cost.
 
+**What English score do I actually need?**
+KAUST's own pages disagree. The entry requirements page lists IELTS 7.0 overall with 6.5 per section. The older kaust.edu.sa/admissions page states TOEFL iBT 81 and IELTS 6.5. Plan for the stricter figure and confirm the TOEFL minimum with admissions before booking a test. The discrepancy is documented in [programs/graduate.md](programs/graduate.md#english-requirements).
+
 **Is Duolingo accepted?**
 For **Visiting Student** applicants, yes. For the **degree programs**, no. Also not accepted for degrees: Medium of Instruction certificates, TOEFL MyBest scores, and IELTS One Skill Retake results.
 
@@ -54,7 +57,7 @@ MS/PhD, the combined pathway, around 5.5 to 6 years. You continue to the PhD wit
 Not through VSRP, which excludes PhD candidates, current KAUST students and KAUST alumni. The CEMSE visiting student route, where you email a professor, is the one to try.
 
 **Is KAUST in Riyadh or Jeddah?**
-Neither. It is in **Thuwal**, on the Red Sea coast, about an hour from Jeddah's international airport. It is a self-contained campus town, not a city university.
+Neither. It is in **Thuwal**, on the Red Sea coast north of Jeddah, roughly an hour from Jeddah's international airport. It is a self-contained campus town, not a city university.
 
 **Do I need to speak Arabic?**
 No. Teaching and research are in English. KAUST reports 120+ nationalities on campus.
@@ -63,4 +66,5 @@ No. Teaching and research are in English. KAUST reports 120+ nationalities on ca
 No. The 2027 edition is at Koc University in Istanbul, 29 June to 4 July 2027. The 2026 edition was the one at KAUST.
 
 **How hard is it to get into MenaML?**
-The 2026 edition had about 2,300 applications for roughly 300 places.
+For the 2026 edition, 300 researchers were selected from more than 2,300 applicants, roughly 13%, through a nomination process based on scientific merit and research capability.
+Source: https://www.kaust.edu.sa/news/kaust-collaboration-mcit-mena-machine-learning-winter-school

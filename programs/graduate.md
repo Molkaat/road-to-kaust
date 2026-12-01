@@ -52,12 +52,18 @@ Students with external sponsorship or a full scholarship that already pays a mon
 | IELTS Academic | **7.0** overall, 6.5 minimum per section |
 | PTE Academic | **71** overall, 67 per section |
 | Cambridge C1 Advanced / C2 Proficiency | **185** overall, 176 per section |
-| TOEFL iBT | The official page publishes "5 overall, 4.5 per section", which does not match the iBT 0 to 120 scale. **Confirm the real figure with admissions@kaust.edu.sa before relying on it.** KAUST's ETS code is 4107 |
+| TOEFL iBT | **Unclear, see the note below.** KAUST's ETS code is 4107 |
+
+> ### ⚠️ KAUST's own pages disagree on the English minimum
+> - The **[entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements)** lists **IELTS 7.0** overall with 6.5 per section, and a TOEFL figure of "5 overall, 4.5 per section", which does not match the iBT 0 to 120 scale and appears to be a display error
+> - The older **[kaust.edu.sa/admissions](https://www.kaust.edu.sa/admissions/)** page states a minimum of **TOEFL iBT 81** and **IELTS 6.5**
+>
+> Both are official KAUST pages. Plan for the **stricter** figure, IELTS 7.0, and email `admissions@kaust.edu.sa` to confirm the current TOEFL minimum before you book a test. Checked 1 December 2026.
 
 - Scores valid **2 years** from the test date
 - **Not accepted:** Medium of Instruction certificates, Duolingo (for degree programs), TOEFL MyBest scores, IELTS One Skill Retake
 - **Waiver:** an in-person degree from an accredited institution in the US, Canada, UK, Ireland, Australia or New Zealand. Distance learning, branch campuses, satellite campuses and joint programs do not qualify
-- **Conditional admission** exists for PhD applicants with lower scores (IELTS 6.5 overall / 6 per section, PTE 64 / 61, Cambridge 176 / 169), with a mandatory Academic English course in the first semester
+- **Conditional admission** exists for Saudi nationals and PhD applicants with lower scores (IELTS 6.5 overall / 6 per section, PTE 64 / 61, Cambridge 176 / 169), with a mandatory Academic English course in the first semester
 - You may apply **without** a score, but you must meet the minimum before enrolment. KAUST does not pay for your test and the Fellowship does not cover it
 
 ## Documents
