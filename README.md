@@ -13,7 +13,7 @@ Admission, funding, internships and research visits at King Abdullah University 
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 ![Stars](https://img.shields.io/github/stars/Molkaat/road-to-kaust?style=social)
 
-**[Open applications](#-open-applications)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
+**[Open applications](#open-applications)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
 
 </div>
 
@@ -25,7 +25,7 @@ Admission, funding, internships and research visits at King Abdullah University 
 
 ---
 
-## 📋 Open applications
+## Open applications
 
 🟢 open now · 🟡 not yet open or dates unannounced · 🔴 closed
 
@@ -43,7 +43,7 @@ Admission, funding, internships and research visits at King Abdullah University 
 | **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
 
-**Last verified: 1 December 2026.** Something stale? [Open an issue](../../issues/new/choose).
+**Last verified: 1 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
 
 ---
 
@@ -91,12 +91,16 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 
 ## Repository structure
 
-| Path | What it covers |
+| File | What it covers |
 |---|---|
-| [programs/](programs/) | The four routes, one file each, with official links and dates |
-| [application/](application/) | What you submit, a dated checklist, and how to approach faculty |
+| [programs/vsrp.md](programs/vsrp.md) | The funded internship: eligibility, benefits, how to apply |
+| [programs/graduate.md](programs/graduate.md) | MS, MS/PhD and PhD: deadlines, requirements, the Fellowship |
+| [programs/visiting-student.md](programs/visiting-student.md) | Short research visits arranged directly with a professor |
+| [programs/schools-and-camps.md](programs/schools-and-camps.md) | MenaML, MEWC, AMS, PSC, SSI, and visas for short stays |
+| [application/checklist.md](application/checklist.md) | Dated checklist for the 3 January 2027 deadline |
+| [application/emailing-professors.md](application/emailing-professors.md) | How to write the email that actually gets answered |
 | [FAQ.md](FAQ.md) | Common questions, each answered with its official source |
-| [my-experience.md](my-experience.md) | Firsthand participant notes, clearly separated from official information |
+| [my-experience.md](my-experience.md) | Firsthand participant notes, kept separate from official information |
 
 ---
 
@@ -110,7 +114,7 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 
 ## Contributing
 
-Deadlines move and links rot. Report either via [an issue](../../issues/new/choose), or open a PR that fixes the entry and its **Last checked** date. Firsthand accounts from people who completed VSRP, a camp or a degree are especially welcome and are credited.
+Deadlines move and links rot. Report either via [an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose), or open a PR that fixes the entry and its **Last checked** date. Firsthand accounts from people who completed VSRP, a camp or a degree are especially welcome and are credited.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 

@@ -1,0 +1,25 @@
+# GitHub Pages configuration for Road to KAUST
+# The site is built from the same markdown files as the repo. Nothing is duplicated.
+
+title: Road to KAUST
+description: >-
+  Every route into KAUST, with official apply links and verified deadlines.
+  Fully funded MS, PhD, VSRP internships and research visits, for MENA and
+  Africa applicants.
+
+theme: jekyll-theme-primer
+
+plugins:
+  - jekyll-relative-links      # makes links to .md files work on the site
+  - jekyll-readme-index        # README.md becomes the site homepage
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+
+relative_links:
+  enabled: true
+  collections: false
+
+exclude:
+  - .github/
+  - "*.zip"
+  - _config.yml

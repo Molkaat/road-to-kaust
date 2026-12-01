@@ -56,4 +56,4 @@ KAUST ran recruitment and Q&A sessions during the week and shared the applicatio
 
 ## One honest limitation
 
-I reached KAUST through a one-week school, not through an internship or a degree program. For the lived experience of VSRP or a PhD there, find someone who did it. If that is you, [open an issue](../../issues/new/choose) and your account will be added with credit.
+I reached KAUST through a one-week school, not through an internship or a degree program. For the lived experience of VSRP or a PhD there, find someone who did it. If that is you, [open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose) and your account will be added with credit.
