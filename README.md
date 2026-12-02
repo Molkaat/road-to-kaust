@@ -35,6 +35,7 @@
 | **Master's student** | The funded internship, or plan a PhD application | [VSRP](programs/vsrp.md) · [Graduate](programs/graduate.md) |
 | **Bachelor's graduate** | MS, or the combined MS/PhD | [Graduate](programs/graduate.md) |
 | **Master's graduate** | PhD | [Graduate](programs/graduate.md) |
+| **Already decided, now writing it** | The application itself | [SOP](application/statement-of-purpose.md) · [CV](application/cv.md) · [Letters](application/recommendation-letters.md) |
 | **Already a PhD student or researcher** | A short research visit, arranged with a professor | [Visiting Student](programs/visiting-student.md) |
 | **Want to see the place and meet people first** | A school or camp | [Schools and camps](programs/schools-and-camps.md) |
 
@@ -112,6 +113,9 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 | [programs/visiting-student.md](programs/visiting-student.md) | Short research visits arranged directly with a professor |
 | [programs/schools-and-camps.md](programs/schools-and-camps.md) | The KAUST camps and schools: MEWC, AMS, PSC, SSI, and visas for short stays |
 | [application/checklist.md](application/checklist.md) | Dated checklist for the 3 January 2027 deadline |
+| [application/statement-of-purpose.md](application/statement-of-purpose.md) | The 750 words, and how to spend them |
+| [application/cv.md](application/cv.md) | The five sections KAUST asks for, and what goes in each |
+| [application/recommendation-letters.md](application/recommendation-letters.md) | Three referees, the 7-day trap, and how to ask |
 | [application/emailing-professors.md](application/emailing-professors.md) | How to write the email that actually gets answered |
 | [FAQ.md](FAQ.md) | Common questions, each answered with its official source |
 | [my-experience.md](my-experience.md) | Firsthand participant notes, kept separate from official information |
