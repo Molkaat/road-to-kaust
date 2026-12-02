@@ -40,7 +40,7 @@
 
 ---
 
-## Open applications: KAUST routes
+## Open applications
 
 🟢 open now · 🟡 not yet open or dates unannounced · 🔴 closed
 
@@ -57,17 +57,7 @@
 | **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
 
-### Related, not hosted by KAUST
-
-Worth knowing, but these are not ways into KAUST. They are listed because the same people tend to want both, and because a school is often how someone first sets foot on a campus.
-
-| Program | Level | Type | Deadline | Status | Apply |
-|---|---|---|---|---|---|
-| **MenaML 2027** | Students, professionals in ML | 1-week school, **Koc University, Istanbul**, 29 Jun to 4 Jul 2027 | Not announced | 🟡 Watch | [mena.ml](https://www.mena.ml) |
-
-The 2026 edition of MenaML was hosted at KAUST. **The 2027 edition is not.** If your goal is specifically KAUST, use the table above instead.
-
-**Last verified: 1 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
+**Last verified: 2 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
 
 ---
 
@@ -120,7 +110,7 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 | [programs/vsrp.md](programs/vsrp.md) | The funded internship: eligibility, benefits, how to apply |
 | [programs/graduate.md](programs/graduate.md) | MS, MS/PhD and PhD: deadlines, requirements, the Fellowship |
 | [programs/visiting-student.md](programs/visiting-student.md) | Short research visits arranged directly with a professor |
-| [programs/schools-and-camps.md](programs/schools-and-camps.md) | MenaML, MEWC, AMS, PSC, SSI, and visas for short stays |
+| [programs/schools-and-camps.md](programs/schools-and-camps.md) | The KAUST camps and schools: MEWC, AMS, PSC, SSI, and visas for short stays |
 | [application/checklist.md](application/checklist.md) | Dated checklist for the 3 January 2027 deadline |
 | [application/emailing-professors.md](application/emailing-professors.md) | How to write the email that actually gets answered |
 | [FAQ.md](FAQ.md) | Common questions, each answered with its official source |
