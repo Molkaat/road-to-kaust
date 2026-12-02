@@ -1,21 +1,23 @@
-<div align="center" markdown="1">
+<div align="center">
 
-# Road to KAUST
+<h1>Road to KAUST</h1>
 
-**Every open route into KAUST, with official apply links and verified deadlines.**
+<p><strong>Every open route into KAUST, with official apply links and verified deadlines.</strong></p>
 
-Admission, funding, internships and research visits at King Abdullah University of Science and Technology (Thuwal, Saudi Arabia), compiled for applicants in machine learning, computer science and engineering, with particular attention to candidates from the MENA region and Africa.
+<p>Admission, funding, internships and research visits at King Abdullah University of Science and Technology (Thuwal, Saudi Arabia), compiled for applicants in machine learning, computer science and engineering, with particular attention to candidates from the MENA region and Africa.</p>
 
-![Last checked](https://img.shields.io/badge/last%20checked-1%20Dec%202026-brightgreen)
-![Open now](https://img.shields.io/badge/open%20now-5%20listings-success)
-![Sources](https://img.shields.io/badge/sources-official%20only-blue)
-![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
-![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
-![Stars](https://img.shields.io/github/stars/Molkaat/road-to-kaust?style=social)
-
-**[Start here](#start-here)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
+<p>
+<img src="https://img.shields.io/badge/last%20checked-2%20Dec%202026-brightgreen" alt="Last checked">
+<img src="https://img.shields.io/badge/open%20now-5%20listings-success" alt="Open now">
+<img src="https://img.shields.io/badge/sources-official%20only-blue" alt="Sources">
+<img src="https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey" alt="License">
+<img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+<img src="https://img.shields.io/github/stars/Molkaat/road-to-kaust?style=social" alt="Stars">
+</p>
 
 </div>
+
+**[Start here](#start-here)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
 
 ---
 
@@ -157,8 +159,6 @@ This repository is **not affiliated with, endorsed by, or produced by KAUST**. I
 
 Content licensed [CC BY 4.0](LICENSE).
 
-<div align="center" markdown="1">
-
-**If this saved you time, star the repo so other students find it.**
-
+<div align="center">
+<p><strong>If this saved you time, star the repo so other students find it.</strong></p>
 </div>
