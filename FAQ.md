@@ -1,7 +1,7 @@
 # FAQ
 
 Common questions about applying to KAUST, each answered with its official source.
-**Last checked: 1 December 2026.**
+**Last checked: 2 December 2026.**
 
 ---
 
@@ -15,9 +15,6 @@ Source: https://admissions.kaust.edu.sa/info-and-contact/faqs
 
 **What does the Fellowship cover?**
 Full tuition and bench fees, on-campus accommodation, health insurance, relocation support, and a living allowance. KAUST says students spend about USD 1,320 per month on average and the stipend more than covers it.
-
-**How much is the stipend exactly?**
-The official admissions pages do not publish a figure. Press coverage of the 2027 intake reports USD 20,000/year for MS and USD 25,000 to 30,000/year for PhD. Treat those as indicative and confirm in your offer letter.
 
 **Does it cost anything to apply?**
 No. There is no application fee.
@@ -33,7 +30,15 @@ Source: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
 Yes, you can submit the application, but you must meet the minimum before you enrol. KAUST does not waive the requirement and the Fellowship does not cover the test cost.
 
 **What English score do I actually need?**
-KAUST's own pages disagree. The entry requirements page lists IELTS 7.0 overall with 6.5 per section. The older kaust.edu.sa/admissions page states TOEFL iBT 81 and IELTS 6.5. Plan for the stricter figure and confirm the TOEFL minimum with admissions before booking a test. The discrepancy is documented in [programs/graduate.md](programs/graduate.md#english-requirements).
+TOEFL iBT 5.0 overall with 4.5 per section, or IELTS 7.0 overall with 6.5 per section.
+
+**Why is the TOEFL requirement only "5"?**
+Because the scale changed. ETS replaced the 0 to 120 TOEFL iBT total with a 1 to 6 scale for tests taken on or after 21 January 2026, so 5.0 out of 6 is the current requirement, not a typo. Scores from before that date stay on the 0 to 120 scale and remain valid for two years. One older KAUST page still shows the old-scale figure of 81. Full explanation in [programs/graduate.md](programs/graduate.md#english-requirements).
+Source: https://www.ets.org/toefl/institutions/ibt/score-scale-update.html
+
+**How much is the stipend?**
+USD 20,000 per year for MS students, and USD 25,000 to 30,000 per year for PhD students depending on qualifications and academic progress. Tuition and bench fees are covered up to USD 35,000 per year, and KAUST values the whole fellowship at USD 70,000 to 80,000 per year.
+Source: https://admissions.kaust.edu.sa/fees-funding
 
 **Is Duolingo accepted?**
 For **Visiting Student** applicants, yes. For the **degree programs**, no. Also not accepted for degrees: Medium of Instruction certificates, TOEFL MyBest scores, and IELTS One Skill Retake results.

@@ -139,7 +139,7 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 | 👤 **Firsthand** | One participant's account, kept in [my-experience.md](my-experience.md) | True for that person, not a rule |
 | ⚠️ **Unconfirmed** | Reported by press or third parties, or contradicted by another official page | Indicative only. Do not plan around it |
 
-Anything unlabelled is Official. The stipend amounts and any acceptance rate derived by arithmetic are ⚠️ Unconfirmed.
+Anything unlabelled is Official. Currently the only ⚠️ Unconfirmed item is the MenaML acceptance rate, which is our arithmetic rather than a published figure.
 
 ---
 

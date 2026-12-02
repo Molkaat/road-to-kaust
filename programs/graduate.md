@@ -5,7 +5,7 @@
 - Apply: https://admissions.kaust.edu.sa/study
 - Timelines: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
 - Entry requirements: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
-- **Last checked: 1 December 2026**
+- **Last checked: 2 December 2026**
 
 ## Deadline
 
@@ -32,9 +32,18 @@ If you have a bachelor's and want a PhD, **MS/PhD is your route**, not the stand
 
 All admitted students receive it automatically. **There is no separate fellowship application.** The details appear in your offer letter.
 
-Covers: full tuition and bench fees, on-campus accommodation, health insurance, relocation support, and a living allowance.
+Published on KAUST's [Fees & Funding page](https://admissions.kaust.edu.sa/fees-funding):
 
-⚠️ **Unconfirmed.** Reported stipend figures, from press coverage rather than any official KAUST page: **USD 20,000/year for MS**, **USD 25,000 to 30,000/year for PhD**. Do not plan a budget around these. The real figure is in your offer letter. KAUST's own FAQ says students spend about USD 1,320 per month on average and the stipend more than covers that.
+| What | Amount |
+|---|---|
+| Tuition and bench fees | Full coverage, worth up to **USD 35,000 / year** |
+| **MS stipend** | **USD 20,000 / year** |
+| **PhD stipend** | **USD 25,000 to 30,000 / year**, depending on qualifications and academic progress |
+| Total fellowship value | KAUST calculates **USD 70,000 to 80,000 / year**, depending on your situation |
+
+Also covered: on-campus accommodation, health insurance and relocation support.
+
+For context, KAUST's FAQ says students spend about **USD 1,320 per month** on average, which the stipend more than covers. Your actual terms are in your offer letter.
 
 Students with external sponsorship or a full scholarship that already pays a monthly stipend may not be eligible.
 
@@ -49,16 +58,21 @@ Students with external sponsorship or a full scholarship that already pays a mon
 
 | Test | Minimum |
 |---|---|
-| IELTS Academic | **7.0** overall, 6.5 minimum per section |
+| **TOEFL iBT** | **5.0 overall**, 4.5 per section, on the new 1 to 6 scale. KAUST's ETS code is 4107 |
+| IELTS Academic | **7.0** overall, 6.5 per section |
 | PTE Academic | **71** overall, 67 per section |
 | Cambridge C1 Advanced / C2 Proficiency | **185** overall, 176 per section |
-| TOEFL iBT | **Unclear, see the note below.** KAUST's ETS code is 4107 |
 
-> ### ⚠️ KAUST's own pages disagree on the English minimum
-> - The **[entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements)** lists **IELTS 7.0** overall with 6.5 per section, and a TOEFL figure of "5 overall, 4.5 per section", which does not match the iBT 0 to 120 scale and appears to be a display error
-> - The older **[kaust.edu.sa/admissions](https://www.kaust.edu.sa/admissions/)** page states a minimum of **TOEFL iBT 81** and **IELTS 6.5**
+> ### 📌 The TOEFL scale changed in 2026. "5 overall" is correct, not a typo
+> ETS replaced the old **0 to 120** TOEFL iBT total with a **1 to 6 scale in half-point increments**, for tests taken **on or after 21 January 2026**. Section scores moved from 0 to 30 onto the same 1 to 6 scale, and the overall score is now the average of the four sections rounded to the nearest half band.
 >
-> Both are official KAUST pages. Plan for the **stricter** figure, IELTS 7.0, and email `admissions@kaust.edu.sa` to confirm the current TOEFL minimum before you book a test. Checked 1 December 2026.
+> So KAUST asking for **5.0 overall and 4.5 per section** is a current requirement on the new scale.
+>
+> **If you sat TOEFL before 21 January 2026**, your score stays on the 0 to 120 scale and remains valid for two years, so it can still be used into late 2027. ETS publishes a comparison chart between the two scales, and score reports show both until January 2028. Email `admissions@kaust.edu.sa` with your old-scale score to confirm it clears the bar.
+>
+> ⚠️ One older KAUST page, [kaust.edu.sa/admissions](https://www.kaust.edu.sa/admissions/), still lists **TOEFL iBT 81** and **IELTS 6.5**. Those are old-scale figures on a page that has not been updated. Use the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) instead.
+>
+> Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 2 December 2026.
 
 - Scores valid **2 years** from the test date
 - **Not accepted:** Medium of Instruction certificates, Duolingo (for degree programs), TOEFL MyBest scores, IELTS One Skill Retake
