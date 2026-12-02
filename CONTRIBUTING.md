@@ -28,6 +28,22 @@ This repo is only useful if the dates are right. Deadlines move, pages get restr
 
 The aim is a reference where a student can find an accurate, sourced answer in minutes.
 
+## No GitHub? No problem
+
+You do not need an account, and you do not need to know git or markdown.
+
+**Just send it in plain words.** A sentence is enough. "The AMS page moved" or "I did VSRP in 2024, here is what it was actually like." I will format it, check it against the official source, and show you the result before anything goes public.
+
+| How | Best for |
+|---|---|
+| **Open an issue** and type into the boxes | Anyone with a GitHub account. The forms ask the questions for you, so there is nothing to format |
+| **The contribution form** | No account, works on a phone. _Link coming, ask for it in the meantime_ |
+| **Message me directly** | Anything you would rather not post publicly |
+
+Credit is yours to choose: your name, anonymous, or none at all.
+
+---
+
 ## Good first contributions
 
 If you want to help but do not know where to start, any of these is genuinely useful and takes under thirty minutes:

@@ -1,0 +1,55 @@
+name: Share your experience
+description: You went through a KAUST program and want to help the next person
+title: "[EXPERIENCE] "
+labels: ["experience"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No formatting needed. Write in plain words, in whatever order comes out. I will tidy it up and show you the result before anything is published.
+  - type: dropdown
+    id: program
+    attributes:
+      label: Which program?
+      options:
+        - VSRP internship
+        - MS
+        - MS/PhD
+        - PhD
+        - Microelectronics Winter Camp
+        - Another camp or school
+        - Short research visit
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When?
+      placeholder: "e.g. 2024, or spring 2025"
+  - type: textarea
+    id: how
+    attributes:
+      label: How did you get in?
+      description: In your own words. What you applied with, what you think mattered.
+    validations:
+      required: true
+  - type: textarea
+    id: money
+    attributes:
+      label: What was funded, and what did you pay yourself?
+      placeholder: "Flights, housing, stipend, visa costs, anything unexpected"
+  - type: textarea
+    id: differently
+    attributes:
+      label: What would you do differently?
+  - type: dropdown
+    id: credit
+    attributes:
+      label: How should you be credited?
+      options:
+        - By name
+        - Anonymously, e.g. "a current KAUST PhD student"
+        - No credit needed
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+name: Add a program
+description: A route into KAUST that is missing here
+title: "[ADD] "
+labels: ["new opportunity"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Program name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who is eligible, and what is funded?
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline or application window

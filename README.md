@@ -141,7 +141,13 @@ Anything unlabelled is Official. Currently the only ⚠️ Unconfirmed item is t
 
 ## Contributing
 
-Deadlines move and links rot. Report either via [an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose), or open a PR that fixes the entry and its **Last checked** date. Firsthand accounts from people who completed VSRP, a camp or a degree are especially welcome and are credited.
+Deadlines move and links rot. **You do not need to know git, or markdown, or even have a GitHub account.**
+
+- Something wrong? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose). The forms ask the questions, you just type the answers
+- Been through a KAUST program? That is the one thing no official page can give anyone. There is a form for it
+- No GitHub account? [Other ways to send it](CONTRIBUTING.md#no-github-no-problem), plain words are fine and I will do the formatting
+
+Credit is yours to choose: your name, anonymous, or none.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
