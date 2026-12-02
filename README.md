@@ -143,6 +143,22 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
+## Contributors
+
+This repo is maintained by one person who attended a one-week school at KAUST. It gets more accurate every time someone who has actually been through a program checks it.
+
+**No names are listed yet.** People appear here only after they have agreed and contributed something.
+
+| Contributor | Role | What they checked or added |
+|---|---|---|
+| _open_ | Reviewer | Current KAUST student or alum who has verified a section |
+| _open_ | Experience report | Completed VSRP, a camp, or a degree |
+| _open_ | Maintainer | Keeps a set of pages current |
+
+If you have been through any KAUST program, a review of one page is a real contribution and is credited here by name, or anonymously if you prefer. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
 ## Disclaimer
 
 This repository is **not affiliated with, endorsed by, or produced by KAUST**. It is maintained by [Molka Trabelsi](https://github.com/Molkaat), PhD researcher at IETR, Universite de Rennes, who is not a KAUST student or employee. Everything here is either linked to an official KAUST source or clearly marked as personal experience. Confirm any date with the official page or with `admissions@kaust.edu.sa` before relying on it.

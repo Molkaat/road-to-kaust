@@ -70,7 +70,12 @@ Students with external sponsorship or a full scholarship that already pays a mon
 >
 > **If you sat TOEFL before 21 January 2026**, your score stays on the 0 to 120 scale and remains valid for two years, so it can still be used into late 2027. ETS publishes a comparison chart between the two scales, and score reports show both until January 2028. Email `admissions@kaust.edu.sa` with your old-scale score to confirm it clears the bar.
 >
-> ⚠️ One older KAUST page, [kaust.edu.sa/admissions](https://www.kaust.edu.sa/admissions/), still lists **TOEFL iBT 81** and **IELTS 6.5**. Those are old-scale figures on a page that has not been updated. Use the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) instead.
+> **Two separate things, do not confuse them:**
+>
+> 1. **The scale changed.** That part is certain and comes from ETS. TOEFL iBT totals of 0 to 120 are retired for new tests
+> 2. **Whether KAUST's bar moved is not stated anywhere.** An older KAUST page, [kaust.edu.sa/admissions](https://www.kaust.edu.sa/admissions/), still shows **TOEFL iBT 81** and **IELTS 6.5**, which are old-scale figures. KAUST has not published a mapping between that and the current 5.0, and has not said whether the requirement became stricter, looser, or stayed the same. Do not assume 5.0 equals 81
+>
+> Use the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) as the current requirement. If you hold an old-scale score, ask `admissions@kaust.edu.sa` whether it clears the bar rather than converting it yourself.
 >
 > Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 2 December 2026.
 

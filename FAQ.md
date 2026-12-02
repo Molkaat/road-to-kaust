@@ -33,7 +33,9 @@ Yes, you can submit the application, but you must meet the minimum before you en
 TOEFL iBT 5.0 overall with 4.5 per section, or IELTS 7.0 overall with 6.5 per section.
 
 **Why is the TOEFL requirement only "5"?**
-Because the scale changed. ETS replaced the 0 to 120 TOEFL iBT total with a 1 to 6 scale for tests taken on or after 21 January 2026, so 5.0 out of 6 is the current requirement, not a typo. Scores from before that date stay on the 0 to 120 scale and remain valid for two years. One older KAUST page still shows the old-scale figure of 81. Full explanation in [programs/graduate.md](programs/graduate.md#english-requirements).
+Because the scale changed. ETS replaced the 0 to 120 TOEFL iBT total with a 1 to 6 scale for tests taken on or after 21 January 2026, so 5.0 out of 6 is the current requirement, not a typo. Scores from before that date stay on the 0 to 120 scale and remain valid for two years.
+
+Separately, an older KAUST page still shows the old-scale figure of 81. KAUST has not published how the two compare, so do not assume 5.0 and 81 are the same bar. If you hold an old-scale score, ask admissions rather than converting it yourself. Full explanation in [programs/graduate.md](programs/graduate.md#english-requirements).
 Source: https://www.ets.org/toefl/institutions/ibt/score-scale-update.html
 
 **How much is the stipend?**
