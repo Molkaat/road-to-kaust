@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" markdown="1">
 
 # Road to KAUST
 
@@ -157,7 +157,7 @@ This repository is **not affiliated with, endorsed by, or produced by KAUST**. I
 
 Content licensed [CC BY 4.0](LICENSE).
 
-<div align="center">
+<div align="center" markdown="1">
 
 **If this saved you time, star the repo so other students find it.**
 
