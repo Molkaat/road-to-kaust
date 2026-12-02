@@ -13,7 +13,7 @@ Admission, funding, internships and research visits at King Abdullah University 
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 ![Stars](https://img.shields.io/github/stars/Molkaat/road-to-kaust?style=social)
 
-**[Open applications](#open-applications)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
+**[Start here](#start-here)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
 
 </div>
 
@@ -25,7 +25,20 @@ Admission, funding, internships and research visits at King Abdullah University 
 
 ---
 
-## Open applications
+## Start here
+
+| You are | Your route | Next step |
+|---|---|---|
+| **Undergraduate, 3rd or 4th year** | The funded internship | [VSRP](programs/vsrp.md) |
+| **Master's student** | The funded internship, or plan a PhD application | [VSRP](programs/vsrp.md) · [Graduate](programs/graduate.md) |
+| **Bachelor's graduate** | MS, or the combined MS/PhD | [Graduate](programs/graduate.md) |
+| **Master's graduate** | PhD | [Graduate](programs/graduate.md) |
+| **Already a PhD student or researcher** | A short research visit, arranged with a professor | [Visiting Student](programs/visiting-student.md) |
+| **Want to see the place and meet people first** | A school or camp | [Schools and camps](programs/schools-and-camps.md) |
+
+---
+
+## Open applications: KAUST routes
 
 🟢 open now · 🟡 not yet open or dates unannounced · 🔴 closed
 
@@ -38,10 +51,19 @@ Admission, funding, internships and research visits at King Abdullah University 
 | **CEMSE Visiting Student** | Undergrad and grad | Research visit, up to 6 months | Rolling, email a professor | 🟢 Open | [Faculty areas](https://cemse.kaust.edu.sa/node/7003) |
 | **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week school | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
 | **Photonics Summer Camp (PSC)** | Not stated | 4-week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
-| **MenaML 2027** | Students, professionals in ML | 1-week school, Istanbul, 29 Jun to 4 Jul 2027 | Not announced | 🟡 Watch | [mena.ml](https://www.mena.ml) |
 | **Microelectronics Winter Camp 2027** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp, 4 Jan to 11 Feb 2027 | Under review | 🔴 Closed, reopens ~Sep | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
 | **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
+
+### Related, not hosted by KAUST
+
+Worth knowing, but these are not ways into KAUST. They are listed because the same people tend to want both, and because a school is often how someone first sets foot on a campus.
+
+| Program | Level | Type | Deadline | Status | Apply |
+|---|---|---|---|---|---|
+| **MenaML 2027** | Students, professionals in ML | 1-week school, **Koc University, Istanbul**, 29 Jun to 4 Jul 2027 | Not announced | 🟡 Watch | [mena.ml](https://www.mena.ml) |
+
+The 2026 edition of MenaML was hosted at KAUST. **The 2027 edition is not.** If your goal is specifically KAUST, use the table above instead.
 
 **Last verified: 1 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
 
@@ -107,8 +129,17 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 ## How this repo is maintained
 
 1. **Official sources only.** Every entry links to a `kaust.edu.sa` page or a named official program site. No aggregator blogs, no reposted screenshots
-2. **Everything is dated.** Each file carries a **Last checked** line. Figures that come from press coverage rather than KAUST are labelled as indicative
-3. **Known discrepancies are flagged, not smoothed over.** Where an official page publishes something inconsistent, the repo says so and tells you to confirm with admissions
+2. **Everything is dated.** Each file carries a **Last checked** line
+3. **Known discrepancies are flagged, not smoothed over.** Where two official pages disagree, the repo shows both and tells you which to plan around
+4. **Every claim says where it comes from**, using three levels:
+
+| Level | Meaning | Treat it as |
+|---|---|---|
+| **Official** | Published on a KAUST or named program page, linked from the entry | Reliable, but confirm dates close to a deadline |
+| 👤 **Firsthand** | One participant's account, kept in [my-experience.md](my-experience.md) | True for that person, not a rule |
+| ⚠️ **Unconfirmed** | Reported by press or third parties, or contradicted by another official page | Indicative only. Do not plan around it |
+
+Anything unlabelled is Official. The stipend amounts and any acceptance rate derived by arithmetic are ⚠️ Unconfirmed.
 
 ---
 

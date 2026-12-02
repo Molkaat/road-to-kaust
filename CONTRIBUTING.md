@@ -27,3 +27,13 @@ This repo is only useful if the dates are right. Deadlines move, pages get restr
 4. In the PR description, paste the official link you verified against
 
 The aim is a reference where a student can find an accurate, sourced answer in minutes.
+
+## Good first contributions
+
+If you want to help but do not know where to start, any of these is genuinely useful and takes under thirty minutes:
+
+1. **Re-verify one file.** Pick a file, open every official link in it, confirm the dates still match, and update its **Last checked** line
+2. **Add a CEMSE program page.** The Photonics Summer Camp and the Applied Mathematics School currently point at the division hub rather than their own pages. Find the official page for one and link it directly
+3. **Confirm the TOEFL minimum.** Two official KAUST pages disagree. Email `admissions@kaust.edu.sa`, then add their answer with the date you received it
+4. **Add a related program.** Another fully funded route in the region that belongs in the "Related" table, with its official link
+5. **Write an experience report.** Use the [experience template](.github/ISSUE_TEMPLATE/share-experience.md). Firsthand accounts of VSRP or a degree are the biggest gap in this repo

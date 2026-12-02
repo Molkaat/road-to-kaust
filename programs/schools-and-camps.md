@@ -19,11 +19,11 @@ The MENA Machine Learning school, a non-profit that moves to a different host ci
 | 2026, 2nd | 24 to 29 January 2026 | **KAUST, Thuwal, Saudi Arabia** |
 | **2027, 3rd** | **29 June to 4 July 2027** | **Koc University, Istanbul, Turkiye** |
 
-**Note for 2027: it is not at KAUST.** If your goal is specifically to see KAUST, this is no longer the door. If your goal is the MENA ML network, it still is.
+**Note for 2027: this is not a KAUST program any more.** If your goal is specifically to see KAUST, this is no longer the door. If your goal is the MENA ML network, it still is.
 
 **Who it is for:** students and professionals with a background in machine learning. Open worldwide, with a special focus on MENA candidates. Format is keynotes, lectures and hands-on coding labs.
 
-**How competitive:** for the 2026 edition, [KAUST reports](https://www.kaust.edu.sa/news/kaust-collaboration-mcit-mena-machine-learning-winter-school) that **300 researchers were selected from more than 2,300 applicants**, through a nomination process based on scientific merit and research capability. That is roughly a **13% acceptance rate**.
+**How competitive:** for the 2026 edition, [KAUST reports](https://www.kaust.edu.sa/news/kaust-collaboration-mcit-mena-machine-learning-winter-school) that **300 researchers were selected from more than 2,300 applicants**, through a nomination process based on scientific merit and research capability. That works out to roughly a **13% acceptance rate**, which is our own arithmetic rather than a figure KAUST published (⚠️ unconfirmed).
 
 Application dates for 2027 are not yet published on the site. Watch https://www.mena.ml and the mailing list.
 

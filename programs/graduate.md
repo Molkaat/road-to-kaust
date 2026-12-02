@@ -34,7 +34,7 @@ All admitted students receive it automatically. **There is no separate fellowshi
 
 Covers: full tuition and bench fees, on-campus accommodation, health insurance, relocation support, and a living allowance.
 
-Reported stipend figures (from press coverage, not the official admissions pages, so treat as indicative): **USD 20,000/year for MS**, **USD 25,000 to 30,000/year for PhD**. KAUST's own FAQ says students spend about USD 1,320 per month on average and the stipend more than covers that.
+⚠️ **Unconfirmed.** Reported stipend figures, from press coverage rather than any official KAUST page: **USD 20,000/year for MS**, **USD 25,000 to 30,000/year for PhD**. Do not plan a budget around these. The real figure is in your offer letter. KAUST's own FAQ says students spend about USD 1,320 per month on average and the stipend more than covers that.
 
 Students with external sponsorship or a full scholarship that already pays a monthly stipend may not be eligible.
 
