@@ -43,8 +43,8 @@ img{max-width:100%;height:auto}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
 :focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:10px;top:10px;background:var(--teal);color:var(--teal-ink);padding:9px 15px;border-radius:var(--r-s);z-index:60}
+.skip{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip:focus{width:auto;height:auto;overflow:visible;clip:auto;left:10px;top:10px;background:var(--teal);color:var(--teal-ink);padding:9px 15px;border-radius:var(--r-s);z-index:60}
 
 /* ---------- header ---------- */
 .topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);
@@ -235,7 +235,7 @@ pre code{background:none;padding:0}
 @media (max-width:900px){
   .foot-grid{grid-template-columns:1fr 1fr}
 }
-@media (max-width:720px){
+@media (max-width:880px){
   body{font-size:16px}
   .menu-btn{display:block}
   .nav{position:fixed;inset:62px 0 auto 0;background:var(--bg);border-bottom:1px solid var(--line);
@@ -293,3 +293,25 @@ pre code{background:none;padding:0}
 .fcount{font-size:13px;color:var(--dim);margin-left:4px}
 tr[hidden]{display:none}
 .ics{font-size:12.5px;font-weight:600;margin-left:8px;white-space:nowrap}
+
+/* ---------- grid corrections ----------
+   auto-fit was leaving orphan cards: four route cards became 3+1, and six
+   guide links became 4+2. Fixed column counts keep every row complete. */
+.cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+.guides{grid-template-columns:repeat(3,minmax(0,1fr))}
+.myths{grid-template-columns:repeat(3,minmax(0,1fr))}
+.contrib-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+/* buttons sit on one line across the contribute cards */
+.contrib-grid article{display:flex;flex-direction:column}
+.contrib-grid article .btn{margin-top:auto;align-self:flex-start}
+
+@media (max-width:1040px){
+  .cards,.guides,.myths,.contrib-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:620px){
+  .cards,.guides,.myths,.contrib-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+/* slightly tighter vertical rhythm: the page was running long */
+@media (min-width:881px){ .section,.contribute{padding:72px 0} }
