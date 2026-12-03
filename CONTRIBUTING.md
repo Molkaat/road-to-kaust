@@ -37,7 +37,7 @@ You do not need an account, and you do not need to know git or markdown.
 | How | Best for |
 |---|---|
 | **Open an issue** and type into the boxes | Anyone with a GitHub account. The forms ask the questions for you, so there is nothing to format |
-| **The contribution form** | No account, works on a phone. _Link coming, ask for it in the meantime_ |
+| **[The contribution form](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform)** | No account, no sign-in, works on a phone. Two minutes |
 | **Message me directly** | Anything you would rather not post publicly |
 
 Credit is yours to choose: your name, anonymous, or none at all.

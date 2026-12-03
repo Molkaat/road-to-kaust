@@ -149,7 +149,7 @@ Deadlines move and links rot. **You do not need to know git, or markdown, or eve
 
 - Something wrong? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose). The forms ask the questions, you just type the answers
 - Been through a KAUST program? That is the one thing no official page can give anyone. There is a form for it
-- No GitHub account? [Other ways to send it](CONTRIBUTING.md#no-github-no-problem), plain words are fine and I will do the formatting
+- No GitHub account? [Use the form](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform), no sign-in and nothing to format. Plain words are fine
 
 Credit is yours to choose: your name, anonymous, or none.
 

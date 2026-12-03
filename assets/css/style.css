@@ -191,7 +191,7 @@ td.hot{color:var(--hotfg);font-weight:650;white-space:nowrap}
 .contrib-grid .btn{padding:10px 18px;font-size:14.5px}
 
 /* ---------- rules ---------- */
-.rules{padding-left:1.2em}
+.rules{padding-left:1.2em;max-width:74ch}
 .rules li{margin:.7em 0;color:var(--fg2)}
 .rules b{color:var(--fg)}
 
