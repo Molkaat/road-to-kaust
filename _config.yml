@@ -7,7 +7,7 @@ description: >-
   Fully funded MS, PhD, VSRP internships and research visits, for MENA and
   Africa applicants.
 
-theme: jekyll-theme-primer
+# No external theme: _layouts/default.html and assets/css/style.css are our own.
 
 plugins:
   - jekyll-relative-links      # makes links to .md files work on the site
@@ -19,8 +19,8 @@ relative_links:
   enabled: true
   collections: false
 
-# Apply the theme layout to every page. Without this, Jekyll converts the
-# markdown but serves it without the theme's stylesheet, so pages look unstyled.
+# Apply our layout to every page. Without this, Jekyll converts the markdown
+# but serves it with no layout and no stylesheet, so pages look unstyled.
 defaults:
   - scope:
       path: ""

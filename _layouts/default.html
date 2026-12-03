@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description | strip_newlines | truncate: 160 }}">
+<meta property="og:title" content="{% if page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}">
+<meta property="og:description" content="{{ site.description | strip_newlines | truncate: 200 }}">
+<meta property="og:image" content="{{ '/assets/kaust-timeline.png' | absolute_url }}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="{{ '/' | relative_url }}">Road to KAUST</a>
+    <nav>
+      <a href="{{ '/programs/vsrp.html' | relative_url }}">Internship</a>
+      <a href="{{ '/programs/graduate.html' | relative_url }}">MS &amp; PhD</a>
+      <a href="{{ '/application/checklist.html' | relative_url }}">Checklist</a>
+      <a href="{{ '/FAQ.html' | relative_url }}">FAQ</a>
+      <a class="gh" href="https://github.com/Molkaat/road-to-kaust">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="deadline"><div class="wrap"><strong>Fall 2027 applications close 3 January 2027.</strong> Fully funded. <a href="{{ '/programs/graduate.html' | relative_url }}">What you need &rarr;</a></div></div>
+
+<main id="content" class="wrap content">
+{{ content }}
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Not affiliated with, endorsed by, or produced by KAUST. Every entry links to an official source and shows when it was last checked. Confirm any date with the official page before relying on it.</p>
+    <p class="muted">Maintained by <a href="https://github.com/Molkaat">Molka Trabelsi</a> · Content licensed CC BY 4.0 · <a href="https://github.com/Molkaat/road-to-kaust/issues/new/choose">Report something out of date</a></p>
+  </div>
+</footer>
+</body>
+</html>

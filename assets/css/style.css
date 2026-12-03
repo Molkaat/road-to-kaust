@@ -1,0 +1,87 @@
+/* Road to KAUST — site styles. Palette matches the banner and timeline. */
+:root{
+  --bg:#0d1b2a; --bg2:#122236; --line:#1f3347; --line2:#2a4259;
+  --fg:#e8eef5; --mut:#9fb0c3; --dim:#7b8ea3;
+  --teal:#38bda6; --amber:#fbbf24; --green:#34c77b; --blue:#60a5fa; --red:#f87171;
+  --wrap:980px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  text-rendering:optimizeLegibility;
+}
+.wrap{max-width:var(--wrap); margin:0 auto; padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:var(--teal);color:#06202b;padding:8px 14px;border-radius:8px;z-index:50}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(13,27,42,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:18px;min-height:58px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:-.01em;color:var(--fg);text-decoration:none;font-size:17px;white-space:nowrap}
+.topbar nav{display:flex;gap:16px;margin-left:auto;flex-wrap:wrap}
+.topbar nav a{color:var(--mut);text-decoration:none;font-size:14.5px;white-space:nowrap}
+.topbar nav a:hover{color:var(--fg)}
+.topbar nav a.gh{color:var(--teal)}
+
+/* deadline strip */
+.deadline{background:linear-gradient(90deg,rgba(251,191,36,.14),rgba(251,191,36,.05));border-bottom:1px solid rgba(251,191,36,.25);font-size:15px;padding:11px 0;color:#f5e3b4}
+.deadline strong{color:var(--amber)}
+.deadline a{color:var(--amber);text-decoration:none;white-space:nowrap}
+.deadline a:hover{text-decoration:underline}
+
+/* content */
+.content{padding:38px 20px 60px}
+.content>p:first-of-type{font-size:18px}
+h1,h2,h3,h4{line-height:1.25;letter-spacing:-.02em;margin:2em 0 .6em;scroll-margin-top:72px}
+h1{font-size:2.3rem;margin-top:.2em}
+h2{font-size:1.5rem;padding-top:.7em;border-top:1px solid var(--line)}
+h3{font-size:1.18rem;color:#cfdcea}
+h4{font-size:1rem;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+p,li{color:#dbe5f0}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+strong{color:#fff}
+hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
+ul,ol{padding-left:1.25em}
+li{margin:.3em 0}
+li::marker{color:var(--dim)}
+img{max-width:100%;height:auto;border-radius:10px}
+
+/* tables: the core of this site */
+table{border-collapse:collapse;width:100%;margin:1.3em 0;font-size:15px;display:block;overflow-x:auto;white-space:normal}
+thead th{background:var(--bg2);color:#fff;font-weight:650;text-align:left;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+th,td{border:1px solid var(--line);padding:10px 13px;vertical-align:top}
+tbody tr:nth-child(even){background:rgba(255,255,255,.022)}
+tbody tr:hover{background:rgba(56,189,166,.06)}
+td a{font-weight:600}
+
+/* callouts: blockquotes carry the warnings */
+blockquote{
+  margin:1.5em 0;padding:16px 20px;background:var(--bg2);
+  border:1px solid var(--line2);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;
+}
+blockquote h3,blockquote h4{margin-top:0;color:var(--amber);text-transform:none;letter-spacing:-.01em;font-size:1.05rem}
+blockquote > :last-child{margin-bottom:0}
+blockquote p{color:#d7e2ee;font-size:15.5px}
+
+code{background:rgba(255,255,255,.07);padding:.15em .4em;border-radius:5px;font-size:.88em;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#bfe9dd}
+pre{background:#0a1724;border:1px solid var(--line);border-radius:10px;padding:16px;overflow-x:auto;font-size:14px}
+pre code{background:none;padding:0;color:#cfe3f5}
+
+/* footer */
+.foot{border-top:1px solid var(--line);margin-top:50px;padding:26px 0 50px;font-size:14px;color:var(--dim)}
+.foot p{color:var(--dim);margin:.4em 0}
+.foot .muted{font-size:13px}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:1.8rem} h2{font-size:1.3rem}
+  .content{padding:26px 16px 44px}
+  .bar{min-height:52px;gap:12px}
+  .topbar nav{gap:13px;margin-left:0;width:100%;padding-bottom:9px;overflow-x:auto}
+  .deadline{font-size:14px}
+  table{font-size:14px}
+  th,td{padding:8px 10px}
+}
