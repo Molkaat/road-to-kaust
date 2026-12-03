@@ -16,6 +16,7 @@ description: >-
 # No external theme: _layouts/default.html and assets/css/style.css are our own.
 
 plugins:
+  - jekyll-sitemap               # generates /sitemap.xml for search engines
   - jekyll-relative-links      # makes links to .md files work on the site
   # jekyll-readme-index intentionally not used: index.html is the site
   # homepage, and README.md stays a repository README.
@@ -44,3 +45,61 @@ exclude:
   - CONTRIBUTING.md         # linked on GitHub, where contributors act
   - LICENSE
   - assets/make_timeline.py
+
+# Per-page SEO. Kept in config rather than front matter so the markdown files
+# stay readable on GitHub, where YAML front matter renders as a table.
+defaults:
+  - scope: {path: "programs/graduate.md"}
+    values:
+      title: "KAUST MS, MS/PhD and PhD: deadlines, funding and requirements"
+      description: "KAUST graduate admission for Fall 2027: the 3 January deadline, the KAUST Fellowship stipend of USD 20,000 to 30,000 a year, GPA and English requirements, and the documents you need."
+  - scope: {path: "programs/vsrp.md"}
+    values:
+      title: "KAUST VSRP internship: eligibility, stipend and how to apply"
+      description: "The KAUST Visiting Student Research Program: USD 1,000 a month plus flights and housing, 2 to 6 months, GPA 3.5, applications accepted all year round."
+  - scope: {path: "programs/visiting-student.md"}
+    values:
+      title: "KAUST visiting student: short research stays with a professor"
+      description: "Short research visits at KAUST, from a few days to six months, arranged directly with a CEMSE faculty member. How it differs from VSRP and how to approach a professor."
+  - scope: {path: "programs/schools-and-camps.md"}
+    values:
+      title: "KAUST summer and winter camps: MEWC, PSC, AMS and SSI"
+      description: "Funded KAUST camps and schools with dates, eligibility and official links: Microelectronics Winter Camp, Photonics Summer Camp, Applied Mathematics School and the Saudi Summer Internship."
+  - scope: {path: "FAQ.md"}
+    values:
+      title: "KAUST application FAQ: fees, GRE, English scores and funding"
+      description: "Common questions about applying to KAUST, each answered with its official source: no application fee, no GRE, automatic fellowship, and what the TOEFL requirement actually is after the 2026 scale change."
+  - scope: {path: "application/checklist.md"}
+    values:
+      title: "KAUST application checklist for the 3 January 2027 deadline"
+      description: "A dated checklist counting back from the KAUST Fall 2027 deadline: referees, transcripts, English test, statement of purpose and the 7-day reference window."
+  - scope: {path: "application/statement-of-purpose.md"}
+    values:
+      title: "KAUST statement of purpose: how to use the 750 words"
+      description: "A word budget for the KAUST statement of purpose, how to name faculty properly, and what to do if your GPA is below the published distribution."
+  - scope: {path: "application/cv.md"}
+    values:
+      title: "KAUST application CV: the five sections they ask for"
+      description: "KAUST asks for a CV with personal details, education, work experience, research and publications, and interests. What belongs in each, and what to leave out."
+  - scope: {path: "application/recommendation-letters.md"}
+    values:
+      title: "KAUST recommendation letters: three referees and the 7-day window"
+      description: "KAUST takes three referees who submit directly, due within seven calendar days of the deadline. Who to ask, how to ask, and how to chase without being a nuisance."
+  - scope: {path: "application/emailing-professors.md"}
+    values:
+      title: "Emailing KAUST professors: the email that gets a reply"
+      description: "How to approach a KAUST faculty member about a research visit: what to put in each paragraph, how long it should be, and when to follow up."
+  - scope: {path: "experiences/index.md"}
+    values:
+      title: "KAUST firsthand experiences from people who went"
+      description: "Signed, firsthand accounts of KAUST programs, kept separate from official information. One account so far and six still wanted, including VSRP and the degree programs."
+  - scope: {path: "experiences/TEMPLATE.md"}
+    values:
+      title: "Experience template"
+      description: "A blank template for contributing a firsthand account of a KAUST program."
+      noindex: true
+      sitemap: false
+  - scope: {path: "experiences/menaml-2026-molka.md"}
+    values:
+      title: "MenaML Winter School 2026 at KAUST: a participant's account"
+      description: "What the MenaML Winter School at KAUST was actually like in January 2026: selection, the week itself, the Arabic hallucination challenge, what it cost and the visa."

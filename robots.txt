@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://molkaat.github.io/road-to-kaust/sitemap.xml
