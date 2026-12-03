@@ -1,6 +1,12 @@
 # GitHub Pages configuration for Road to KAUST
 # The site is built from the same markdown files as the repo. Nothing is duplicated.
 
+# Required for a project site: without baseurl every relative_url resolves to
+# molkaat.github.io/... instead of molkaat.github.io/road-to-kaust/..., so the
+# stylesheet, the script and the nav links all 404.
+url: "https://molkaat.github.io"
+baseurl: "/road-to-kaust"
+
 title: Road to KAUST
 description: >-
   Every route into KAUST, with official apply links and verified deadlines.
