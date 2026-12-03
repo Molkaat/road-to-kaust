@@ -1,4 +1,4 @@
-# Door 4: Schools, camps and winter schools
+# Schools and camps
 
 **The cheapest way to get on campus and meet people.** A week at KAUST that turns into contacts, and sometimes into a VSRP or a PhD application.
 

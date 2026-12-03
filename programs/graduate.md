@@ -1,11 +1,11 @@
-# Door 2: MS, MS/PhD and PhD
+# MS, MS/PhD and PhD
 
 **The main route, and the one with a hard deadline.** Admission comes with funding attached.
 
 - Apply: https://admissions.kaust.edu.sa/study
 - Timelines: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
 - Entry requirements: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
-- **Last checked: 2 December 2026**
+- **Last checked: 3 December 2026**
 
 ## Deadline
 

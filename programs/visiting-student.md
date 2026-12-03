@@ -1,4 +1,4 @@
-# Door 3: Visiting Student, short stays
+# Visiting Student, short research stays
 
 **The flexible, least known route.** Not the same as VSRP, and worth knowing if you do not fit VSRP's eligibility.
 

@@ -1,0 +1,6 @@
+<svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect x="1" y="1" width="30" height="30" rx="9" class="lg-bg"/>
+  <path d="M9 24c0-5 4-6 7-7.5S23 13 23 9" class="lg-path" fill="none" stroke-linecap="round" stroke-dasharray="3.2 3.6"/>
+  <circle cx="9" cy="24" r="2.6" class="lg-start"/>
+  <circle cx="23" cy="8.6" r="3.1" class="lg-star"/>
+</svg>

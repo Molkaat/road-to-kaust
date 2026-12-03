@@ -17,7 +17,8 @@ description: >-
 
 plugins:
   - jekyll-relative-links      # makes links to .md files work on the site
-  - jekyll-readme-index        # README.md becomes the site homepage
+  # jekyll-readme-index intentionally not used: index.html is the site
+  # homepage, and README.md stays a repository README.
   - jekyll-optional-front-matter
   - jekyll-titles-from-headings
 
@@ -37,3 +38,9 @@ exclude:
   - .github/
   - "*.zip"
   - _config.yml
+  - _preview_home.html      # local render used for visual testing
+  - _preview_inner.html
+  - README.md               # the repository README, not a page of the site
+  - CONTRIBUTING.md         # linked on GitHub, where contributors act
+  - LICENSE
+  - assets/make_timeline.py

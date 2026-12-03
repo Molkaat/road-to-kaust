@@ -1,4 +1,4 @@
-# Door 1: VSRP (Visiting Student Research Program)
+# VSRP, the funded research internship
 
 **The easiest realistic entry point if you are still a student.** A fully funded research internship at KAUST, applications accepted all year round.
 
