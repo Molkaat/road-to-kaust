@@ -54,7 +54,7 @@ Fully funded MS, PhD, internships and research visits &mdash; for applicants in 
 | **CEMSE Visiting Student** | Undergrad and grad | Research visit, up to 6 months | Rolling, email a professor | 🟢 Open | [Faculty areas](https://cemse.kaust.edu.sa/node/7003) |
 | **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week funded school | ⚠️ Unconfirmed, official page still shows 2025 | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/amfs) |
 | **Photonics Summer Camp (PSC)** | Fresh grads, senior undergrad, master's, GPA 3.5+ | 4-week funded internship | 2026 ran 1 to 30 Jul; no 2027 dates yet | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/photonicscamp) |
-| **Microelectronics Winter Camp** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp | Passed for the Jan 2027 edition, next window expected ~Sep 2027 | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
+| **Microelectronics Winter Camp** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp | Jan 2027 edition passed; next window expected ~Sep 2027 · **[tell me when it opens](https://github.com/Molkaat/road-to-kaust/issues/new?template=02-correction.yml)** | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
 | **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | 2026 ran 15 Jun to 6 Aug; registration closed | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
 
@@ -118,7 +118,7 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 | [application/recommendation-letters.md](application/recommendation-letters.md) | Three referees, the 7-day trap, and how to ask |
 | [application/emailing-professors.md](application/emailing-professors.md) | How to write the email that actually gets answered |
 | [FAQ.md](FAQ.md) | Common questions, each answered with its official source |
-| [my-experience.md](my-experience.md) | Firsthand participant notes, kept separate from official information |
+| [experiences/index.md](experiences/index.md) | Firsthand accounts, one per person, kept separate from official information |
 
 ---
 
@@ -132,7 +132,7 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 | Level | Meaning | Treat it as |
 |---|---|---|
 | **Official** | Published on a KAUST or named program page, linked from the entry | Reliable, but confirm dates close to a deadline |
-| 👤 **Firsthand** | One participant's account, kept in [my-experience.md](my-experience.md) | True for that person, not a rule |
+| 👤 **Firsthand** | One participant's account, kept in [experiences/index.md](experiences/index.md) | True for that person, not a rule |
 | ⚠️ **Unconfirmed** | Reported by press or third parties, or contradicted by another official page | Indicative only. Do not plan around it |
 
 Anything unlabelled is Official. The ⚠️ Unconfirmed items right now are the Applied Mathematics School dates, which the official page has not published, and the MenaML acceptance rate in the firsthand notes, which is our own arithmetic.
@@ -153,19 +153,27 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-## Contributors
+## Open gaps, and who can fill them
 
-This repo is maintained by one person who attended a one-week school at KAUST. It gets more accurate every time someone who has actually been through a program checks it.
+Nobody has written these yet. Each one is a real hole in the guide, not a chore.
 
-**No names are listed yet.** People appear here only after they have agreed and contributed something.
-
-| Contributor | Role | What they checked or added |
+| What is missing | Who can fill it | |
 |---|---|---|
-| _open_ | Reviewer | Current KAUST student or alum who has verified a section |
-| _open_ | Experience report | Completed VSRP, a camp, or a degree |
-| _open_ | Maintainer | Keeps a set of pages current |
+| **A VSRP account.** There are zero. Not one person has written up the internship | Anyone who did VSRP, any division, any year | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
+| **An MS or PhD account.** Application, interview, fellowship onboarding, arriving | Any current student or alum | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
+| **The TOEFL answer.** How KAUST treats scores from before the January 2026 scale change. Their own pages do not say | Anyone willing to email admissions and paste the reply | [Take it on](https://github.com/Molkaat/road-to-kaust/issues/4) |
+| **The AMS 2027 dates.** The official page still advertises the 2025 edition | Anyone who can get CEMSE to confirm | [Take it on](https://github.com/Molkaat/road-to-kaust/issues/2) |
+| **Life after you arrive.** Housing, costs, transport, what surprised you | Anyone who has lived on campus | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
 
-If you have been through any KAUST program, a review of one page is a real contribution and is credited here by name, or anonymously if you prefer. See [CONTRIBUTING.md](CONTRIBUTING.md).
+No GitHub account needed. [Use the form](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform), it takes two minutes.
+
+**Credited however you choose:** your name, anonymous, or not at all.
+
+### Who has contributed
+
+| Contributor | What they added |
+|---|---|
+| [Molka Trabelsi](https://github.com/Molkaat) | MenaML 2026 account, and everything sourced so far |
 
 ---
 

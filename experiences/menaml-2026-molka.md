@@ -1,6 +1,8 @@
-# Firsthand notes
+# MenaML Winter School 2026, at KAUST
 
-Every other file in this repo is sourced from official KAUST pages. **This file is first-person observation, not official information, and should be read as one participant's account.**
+**Molka Trabelsi** · attended 24 to 29 January 2026 · written December 2026
+
+> Every other file in this repo is sourced from official KAUST pages. This one is not. It is first-person observation and should be read as one participant's account.
 
 ## Context
 
@@ -56,4 +58,4 @@ KAUST ran recruitment and Q&A sessions during the week and shared the applicatio
 
 ## One honest limitation
 
-I reached KAUST through a one-week school, not through an internship or a degree program. For the lived experience of VSRP or a PhD there, find someone who did it. If that is you, [open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose) and your account will be added with credit.
+I reached KAUST through a one-week school, not through an internship or a degree program. For the lived experience of VSRP or a PhD there, find someone who did it. If that is you, [add yours](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) and your account will be added with credit.

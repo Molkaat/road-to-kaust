@@ -321,3 +321,14 @@ tr[hidden]{display:none}
 
 /* slightly tighter vertical rhythm: the page was running long */
 @media (min-width:881px){ .section,.contribute{padding:72px 0} }
+
+/* ---------- open gaps and inline contribution prompts ---------- */
+.gap{display:inline-block;margin-top:5px;font-size:12px;font-weight:650;color:var(--link)}
+.sec-edit{float:right;font-size:13px;font-weight:600;color:var(--mut);border:1px solid var(--line2);
+  border-radius:var(--r-pill);padding:4px 13px;letter-spacing:0;margin-top:6px}
+.sec-edit:hover{color:var(--link);border-color:var(--link);text-decoration:none}
+.btn-sm{padding:7px 15px;font-size:13.5px;white-space:nowrap}
+.gaps td .sub{display:block;color:var(--dim);font-size:13px;font-weight:400;margin-top:3px}
+.gaps table{min-width:620px}
+.gaps td:last-child{text-align:right}
+@media (max-width:620px){ .sec-edit{float:none;display:inline-block;margin:8px 0 0} }
