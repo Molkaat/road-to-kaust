@@ -2,34 +2,22 @@
 
 <h1>Road to KAUST</h1>
 
-<p><strong>Every open route into KAUST, with official apply links and verified deadlines.</strong></p>
-
-<p>Admission, funding, internships and research visits at King Abdullah University of Science and Technology (Thuwal, Saudi Arabia), compiled for applicants in machine learning, computer science and engineering, with particular attention to candidates from the MENA region and Africa.</p>
+<p><strong>Every route into KAUST, with official apply links and verified deadlines.</strong><br>
+Fully funded MS, PhD, internships and research visits &mdash; for applicants in ML, CS and engineering, especially from MENA and Africa.</p>
 
 <p>
-<img src="https://img.shields.io/badge/last%20checked-3%20Dec%202026-brightgreen" alt="Last checked">
-<img src="https://img.shields.io/badge/open%20now-5%20listings-success" alt="Open now">
-<img src="https://img.shields.io/badge/sources-official%20only-blue" alt="Sources">
-<img src="https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey" alt="License">
-<img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
-<img src="https://img.shields.io/github/stars/Molkaat/road-to-kaust?style=social" alt="Stars">
+<img src="https://img.shields.io/badge/last%20checked-3%20Dec%202026-brightgreen" alt="Last checked 3 Dec 2026">
+<img src="https://img.shields.io/badge/open%20now-5%20listings-success" alt="5 listings open now">
+<img src="https://img.shields.io/badge/sources-official%20only-blue" alt="Official sources only">
 </p>
+
+<p><a href="https://molkaat.github.io/road-to-kaust/"><strong>Read it as a website &rarr;</strong></a></p>
 
 </div>
 
-**[Start here](#start-here)** · **[Key dates](#key-dates)** · **[Checklist](application/checklist.md)** · **[FAQ](FAQ.md)** · **[Firsthand notes](my-experience.md)**
-
----
-
-> ### ⏰ Closing next
-> **Fall 2027 graduate applications (MS, MS/PhD, PhD) close 3 January 2027.**
-> Opened 28 September 2026 · Decisions 25 February 2027 · Semester starts 29 August 2027
-
----
-
-![The KAUST application year: VSRP and visiting student open all year, MS/MS-PhD/PhD applications open 28 September and close 3 January, decisions 25 February, semester starts 29 August](assets/kaust-timeline.png)
-
----
+> ### ⏰ Closing next: **3 January 2027**
+> Fall 2027 graduate applications (MS, MS/PhD, PhD). Opened 28 September 2026 · Decisions 25 February 2027 · Semester starts 29 August 2027.
+> **[Apply](https://admissions.kaust.edu.sa/study)** · **[What you need](programs/graduate.md)**
 
 ## Start here
 
@@ -42,6 +30,10 @@
 | **Already decided, now writing it** | The application itself | [SOP](application/statement-of-purpose.md) · [CV](application/cv.md) · [Letters](application/recommendation-letters.md) |
 | **Already a PhD student or researcher** | A short research visit, arranged with a professor | [Visiting Student](programs/visiting-student.md) |
 | **Want to see the place and meet people first** | A school or camp | [Schools and camps](programs/schools-and-camps.md) |
+
+---
+
+![The KAUST application year: VSRP and visiting student open all year, MS/MS-PhD/PhD applications open 28 September and close 3 January, decisions 25 February, semester starts 29 August](assets/kaust-timeline.png)
 
 ---
 
