@@ -29,9 +29,14 @@
   </div>
 </header>
 
-{% unless page.url == '/' or page.url == '/index.html' %}
-<div class="deadline"><div class="wrap"><strong>Fall 2027 applications close 3 January 2027.</strong> Fully funded. <a href="{{ '/programs/graduate.html' | relative_url }}">What you need &rarr;</a></div></div>
-{% endunless %}
+<div class="deadline">
+  <div class="wrap">
+    <span class="dot"></span>
+    <strong>Fall 2027 applications close 3 January 2027.</strong>
+    <span class="count" data-countdown="2027-01-03">Fully funded</span>
+    <a href="{{ '/programs/graduate.html' | relative_url }}">What you need &rarr;</a>
+  </div>
+</div>
 
 <main id="content" class="wrap content">
 {{ content }}
@@ -43,5 +48,6 @@
     <p class="muted">Maintained by <a href="https://github.com/Molkaat">Molka Trabelsi</a> · Content licensed CC BY 4.0 · <a href="https://github.com/Molkaat/road-to-kaust/issues/new/choose">Report something out of date</a></p>
   </div>
 </footer>
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>
