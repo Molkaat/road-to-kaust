@@ -76,7 +76,7 @@ description: Every route into KAUST, with official apply links and verified dead
           <div><dt>Stipend</dt><dd>$20k&ndash;$30k / year</dd></div>
           <div><dt>Deadline</dt><dd class="hot">3 January 2027</dd></div>
         </dl>
-        <p class="status"><span class="pill open">Open</span></p>
+        <p class="status"><span class="pill open">Open</span> <a class="ics" href="{{ '/assets/kaust-fall-2027.ics' | relative_url }}" download>Add deadline to calendar</a></p>
         <a class="card-go" href="{{ '/programs/graduate.html' | relative_url }}">Requirements and deadlines<span aria-hidden="true">&rarr;</span></a>
       </article>
 
@@ -123,24 +123,35 @@ description: Every route into KAUST, with official apply links and verified dead
   <div class="wrap">
     <h2 class="sec-title">What is open right now</h2>
     <p class="sec-sub"><span class="k open"></span>open <span class="k watch"></span>not yet announced <span class="k shut"></span>closed · Last verified 3 December 2026</p>
+
+    <div class="filters" role="group" aria-label="Filter opportunities">
+      <button type="button" class="chip on" data-filter="all">All</button>
+      <button type="button" class="chip" data-filter="open">Open now</button>
+      <button type="button" class="chip" data-filter="undergrad">Undergraduate</button>
+      <button type="button" class="chip" data-filter="masters">Master's</button>
+      <button type="button" class="chip" data-filter="phd">PhD</button>
+      <span class="fcount" aria-live="polite"></span>
+    </div>
+
     <div class="tablewrap">
       <table>
         <thead><tr><th>Program</th><th>Level</th><th>Type</th><th>Deadline</th><th>Status</th><th>Apply</th></tr></thead>
         <tbody>
-          <tr><td><b>MS, Fall 2027</b></td><td>Bachelor's holders</td><td>Funded degree, 1.5 to 2 yrs</td><td class="hot">3 Jan 2027</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/study">Apply</a></td></tr>
-          <tr><td><b>MS/PhD, Fall 2027</b></td><td>Bachelor's holders</td><td>Funded degree, 5.5 to 6 yrs</td><td class="hot">3 Jan 2027</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/study">Apply</a></td></tr>
-          <tr><td><b>PhD, Fall 2027</b></td><td>Master's holders</td><td>Funded degree, 4 yrs</td><td class="hot">3 Jan 2027</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/study">Apply</a></td></tr>
-          <tr><td><b>VSRP internship</b></td><td>3rd/4th yr bachelor's, master's</td><td>Paid internship, 2 to 6 months</td><td>Rolling, all year</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/internship/search">124 projects</a></td></tr>
-          <tr><td><b>CEMSE visiting student</b></td><td>Undergrad and grad</td><td>Research visit, up to 6 months</td><td>Rolling, email a professor</td><td><span class="pill open">Open</span></td><td><a href="https://cemse.kaust.edu.sa/node/7003">Faculty areas</a></td></tr>
-          <tr><td><b>Applied Mathematics School</b></td><td>Undergrad, master's</td><td>1-week funded school</td><td>⚠️ Official page still shows 2025</td><td><span class="pill watch">Watch</span></td><td><a href="https://cemse.kaust.edu.sa/amfs">Program page</a></td></tr>
-          <tr><td><b>Photonics Summer Camp</b></td><td>Fresh grads, senior undergrad, master's, GPA 3.5+</td><td>4-week funded internship</td><td>2026 ran 1&ndash;30 Jul; no 2027 dates</td><td><span class="pill watch">Watch</span></td><td><a href="https://cemse.kaust.edu.sa/photonicscamp">Program page</a></td></tr>
-          <tr><td><b>Microelectronics Winter Camp</b></td><td>Senior undergrad, master's, recent grads, GPA 3.5+</td><td>6-week funded camp</td><td>Next window expected ~Sep 2027</td><td><span class="pill shut">Closed</span></td><td><a href="https://cemse.kaust.edu.sa/microelectronicscamp">Program page</a></td></tr>
-          <tr><td><b>Saudi Summer Internship</b></td><td><b>Saudi nationals only</b></td><td>6 to 10 week internship</td><td>2026 ran 15 Jun&ndash;6 Aug</td><td><span class="pill shut">Closed</span></td><td><a href="https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi">Program page</a></td></tr>
-          <tr><td><b>PhD, Spring 2027</b></td><td>Master's holders</td><td>Funded degree</td><td>Closed 27 Sep 2026</td><td><span class="pill shut">Closed</span></td><td>Next intake Fall 2027</td></tr>
+          <tr data-tags="open masters"><td><b>MS, Fall 2027</b></td><td>Bachelor's holders</td><td>Funded degree, 1.5 to 2 yrs</td><td class="hot">3 Jan 2027</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/study">Apply</a></td></tr>
+          <tr data-tags="open masters"><td><b>MS/PhD, Fall 2027</b></td><td>Bachelor's holders</td><td>Funded degree, 5.5 to 6 yrs</td><td class="hot">3 Jan 2027</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/study">Apply</a></td></tr>
+          <tr data-tags="open phd"><td><b>PhD, Fall 2027</b></td><td>Master's holders</td><td>Funded degree, 4 yrs</td><td class="hot">3 Jan 2027</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/study">Apply</a></td></tr>
+          <tr data-tags="open undergrad masters"><td><b>VSRP internship</b></td><td>3rd/4th yr bachelor's, master's</td><td>Paid internship, 2 to 6 months</td><td>Rolling, all year</td><td><span class="pill open">Open</span></td><td><a href="https://admissions.kaust.edu.sa/internship/search">124 projects</a></td></tr>
+          <tr data-tags="open undergrad masters phd"><td><b>CEMSE visiting student</b></td><td>Undergrad and grad</td><td>Research visit, up to 6 months</td><td>Rolling, email a professor</td><td><span class="pill open">Open</span></td><td><a href="https://cemse.kaust.edu.sa/node/7003">Faculty areas</a></td></tr>
+          <tr data-tags="undergrad masters"><td><b>Applied Mathematics School</b></td><td>Undergrad, master's</td><td>1-week funded school</td><td>⚠️ Official page still shows 2025</td><td><span class="pill watch">Watch</span></td><td><a href="https://cemse.kaust.edu.sa/amfs">Program page</a></td></tr>
+          <tr data-tags="undergrad masters"><td><b>Photonics Summer Camp</b></td><td>Fresh grads, senior undergrad, master's, GPA 3.5+</td><td>4-week funded internship</td><td>2026 ran 1&ndash;30 Jul; no 2027 dates</td><td><span class="pill watch">Watch</span></td><td><a href="https://cemse.kaust.edu.sa/photonicscamp">Program page</a></td></tr>
+          <tr data-tags="undergrad masters"><td><b>Microelectronics Winter Camp</b></td><td>Senior undergrad, master's, recent grads, GPA 3.5+</td><td>6-week funded camp</td><td>Next window expected ~Sep 2027</td><td><span class="pill shut">Closed</span></td><td><a href="https://cemse.kaust.edu.sa/microelectronicscamp">Program page</a></td></tr>
+          <tr data-tags="undergrad masters"><td><b>Saudi Summer Internship</b></td><td><b>Saudi nationals only</b></td><td>6 to 10 week internship</td><td>2026 ran 15 Jun&ndash;6 Aug</td><td><span class="pill shut">Closed</span></td><td><a href="https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi">Program page</a></td></tr>
+          <tr data-tags="phd"><td><b>PhD, Spring 2027</b></td><td>Master's holders</td><td>Funded degree</td><td>Closed 27 Sep 2026</td><td><span class="pill shut">Closed</span></td><td>Next intake Fall 2027</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">Source: <a href="https://admissions.kaust.edu.sa/how-to-apply/admission-timelines">KAUST admission timelines</a>. KAUST states these dates are tentative and can change with application volume. Something stale? <a href="https://github.com/Molkaat/road-to-kaust/issues/new/choose">Open an issue</a>.</p>
+    <p class="note">Source: <a href="https://admissions.kaust.edu.sa/how-to-apply/admission-timelines">KAUST admission timelines</a>. KAUST states these dates are tentative and can change with application volume. Something stale? <a href="{{ '/contribute/' | relative_url }}">Tell me</a>.</p>
+    <p class="note"><b>Want to be told when a date changes?</b> <a href="https://github.com/Molkaat/road-to-kaust/subscription">Watch the repository</a> and GitHub emails you on every update. Or <a href="{{ '/assets/kaust-fall-2027.ics' | relative_url }}" download>add the Fall 2027 deadline to your calendar</a>, with reminders two weeks and three days before.</p>
   </div>
 </section>
 

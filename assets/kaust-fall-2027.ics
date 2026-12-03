@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Road to KAUST//Application deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kaust-fall-2027-graduate@road-to-kaust
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:KAUST Fall 2027 application deadline (MS, MS/PhD, PhD)
+DESCRIPTION:Applications for the KAUST Fall 2027 intake close today.\nFully funded: tuition, stipend, housing, health insurance.\nApply: https://admissions.kaust.edu.sa/study\nGuide: https://molkaat.github.io/road-to-kaust/\n\nKAUST states its dates are tentative and can change with application volume. Confirm on the official page.
+URL:https://admissions.kaust.edu.sa/study
+BEGIN:VALARM
+TRIGGER:-P14D
+ACTION:DISPLAY
+DESCRIPTION:KAUST Fall 2027 applications close in 2 weeks
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:KAUST Fall 2027 applications close in 3 days
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kaust-fall-2027-decisions@road-to-kaust
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:KAUST Fall 2027 admission decisions released
+DESCRIPTION:Decisions for the KAUST Fall 2027 intake are expected from today. Dates are tentative.
+END:VEVENT
+END:VCALENDAR

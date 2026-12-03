@@ -79,4 +79,29 @@
     onScroll();
     addEventListener('scroll', onScroll, { passive: true });
   }
+
+  /* 6. Filter the opportunities table. Rows carry data-tags; with no JS the
+        whole table is simply shown, which is the correct fallback. */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  if (chips.length) {
+    var rows = document.querySelectorAll('tbody tr[data-tags]');
+    var out = document.querySelector('.fcount');
+    var apply = function (f) {
+      var n = 0;
+      Array.prototype.forEach.call(rows, function (r) {
+        var show = f === 'all' || (' ' + r.getAttribute('data-tags') + ' ').indexOf(' ' + f + ' ') > -1;
+        r.hidden = !show;
+        if (show) n++;
+      });
+      if (out) out.textContent = n + (n === 1 ? ' listing' : ' listings');
+    };
+    Array.prototype.forEach.call(chips, function (c) {
+      c.addEventListener('click', function () {
+        Array.prototype.forEach.call(chips, function (o) { o.classList.remove('on'); });
+        c.classList.add('on');
+        apply(c.getAttribute('data-filter'));
+      });
+    });
+    apply('all');
+  }
 })();
