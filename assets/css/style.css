@@ -200,7 +200,9 @@ td.hot{color:var(--hotfg);font-weight:650;white-space:nowrap}
 .rules b{color:var(--fg)}
 
 /* ---------- prose pages ---------- */
-.prose{max-width:var(--read);padding-top:var(--s5);padding-bottom:var(--s6)}
+.prose{max-width:var(--read);padding-top:var(--s5);padding-bottom:var(--s6);overflow-wrap:break-word}
+/* bare URLs in prose are unbreakable and push narrow screens sideways */
+.prose a,.prose code,.prose td,.prose li{overflow-wrap:break-word}
 .prose h1{font-size:clamp(1.9rem,4vw,2.5rem);letter-spacing:-.025em;margin:0 0 .5em;line-height:1.15}
 .prose h2{font-size:1.45rem;letter-spacing:-.02em;margin:2em 0 .6em;padding-top:.8em;border-top:1px solid var(--line)}
 .prose h3{font-size:1.14rem;margin:1.7em 0 .5em}
@@ -222,7 +224,7 @@ pre code{background:none;padding:0}
 /* ---------- footer ---------- */
 .foot{border-top:1px solid var(--line);background:var(--surf);padding:var(--s5) 0 var(--s4);font-size:14.5px}
 .foot-grid{display:grid;gap:var(--s4);grid-template-columns:1.5fr 1fr 1fr 1fr}
-.foot h3{font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--dim);margin:0 0 12px}
+.foot h2{font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--dim);margin:0 0 12px}
 .foot a{display:block;color:var(--mut);margin:7px 0}
 .foot a:hover{color:var(--fg)}
 .foot-brand{margin-bottom:12px}

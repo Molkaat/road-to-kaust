@@ -2,6 +2,8 @@
 
 Needed for the **Visiting Student / CEMSE** route, where you contact a faculty member directly. Optional but useful for the graduate route.
 
+> Unlike the rest of this repo, nothing on this page is official KAUST guidance. It is judgement about what works, and you should weigh it as that.
+
 ## Why most of these emails fail
 
 They are about the sender. "I am passionate about AI and would love to join your esteemed lab" tells the professor nothing, and they get dozens a week. The email has to show you read their work and that you can do something specific for them.

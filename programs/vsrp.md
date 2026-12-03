@@ -4,11 +4,11 @@
 
 - Official page: https://admissions.kaust.edu.sa/study/internships
 - Project search: https://admissions.kaust.edu.sa/internship/search
-- **Last checked: 1 December 2026**
+- **Last checked: 3 December 2026**
 
 ## Who can apply
 
-- 3rd or 4th year **bachelor's** students, or **master's** students, in a STEM field
+- Undergraduates entering **at least their 3rd year**, and **master's** students, in a STEM field
 - Minimum **GPA 3.5 / 4.0** or equivalent (note: this is higher than the graduate programs, which ask 3.0)
 - Proof of English proficiency. Accepted: IELTS, TOEFL, PTE Academic, Cambridge C1/C2, **Duolingo** (Duolingo is accepted for visiting students but not for the degree programs)
 - Not required if your degree was earned through in-person study in the US, Canada, UK, Ireland, Australia or New Zealand

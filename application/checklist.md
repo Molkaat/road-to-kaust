@@ -2,6 +2,8 @@
 
 For the **graduate** application (MS, MS/PhD, PhD). Fall 2027 deadline: **3 January 2027**.
 
+> Dates and requirements here come from [programs/graduate.md](../programs/graduate.md), which cites the official KAUST pages. The timings in this checklist, how far ahead to start each step, are judgement. **Last checked: 3 December 2026.**
+
 ## Start 8 weeks out
 
 - [ ] Decide your track: MS, MS/PhD, or PhD. You get **one** application per year, so this choice is final
