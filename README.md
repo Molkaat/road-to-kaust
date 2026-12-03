@@ -56,13 +56,13 @@
 | **PhD, Fall 2027** | Master's holders | Fully funded degree, 4 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
 | **VSRP internship** | 3rd / 4th yr bachelor's, master's | Paid internship, 2 to 6 months | Rolling, all year | 🟢 Open | [124 projects](https://admissions.kaust.edu.sa/internship/search) |
 | **CEMSE Visiting Student** | Undergrad and grad | Research visit, up to 6 months | Rolling, email a professor | 🟢 Open | [Faculty areas](https://cemse.kaust.edu.sa/node/7003) |
-| **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week school | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
-| **Photonics Summer Camp (PSC)** | Not stated | 4-week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
+| **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week funded school | ⚠️ Unconfirmed, official page still shows 2025 | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/amfs) |
+| **Photonics Summer Camp (PSC)** | Fresh grads, senior undergrad, master's, GPA 3.5+ | 4-week funded internship | 2026 ran 1 to 30 Jul; no 2027 dates yet | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/photonicscamp) |
 | **Microelectronics Winter Camp 2027** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp, 4 Jan to 11 Feb 2027 | Under review | 🔴 Closed, reopens ~Sep | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
-| **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | Not announced | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/node/7003) |
+| **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | 2026 ran 15 Jun to 6 Aug; registration closed | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
 
-**Last verified: 2 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
+**Last verified: 3 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
 
 ---
 

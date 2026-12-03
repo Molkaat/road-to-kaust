@@ -2,7 +2,7 @@
 
 **The cheapest way to get on campus and meet people.** A week at KAUST that turns into contacts, and sometimes into a VSRP or a PhD application.
 
-**Last checked: 1 December 2026**
+**Last checked: 3 December 2026**
 
 ---
 
@@ -37,10 +37,10 @@ Run by the CEMSE division: https://cemse.kaust.edu.sa/node/7003
 
 | Program | Length | Who | Notes |
 |---|---|---|---|
-| **Microelectronics Winter Camp (MEWC)** | 6 weeks | Bachelor's students in at least their penultimate year, bachelor's graduates, or master's students in electrical engineering, physics, mathematics, materials science, bioengineering or related fields. Successful candidates typically have **GPA above 3.50**. TOEFL iBT 79 or IELTS 6.0 recommended | **2027 edition: 4 Jan to 11 Feb 2027, applications already under review.** Expect the next window to open around September. Fully sponsored: stipend, free on-campus accommodation, visa and logistics support. Package is CV, transcripts in English, passport copy, and interviews with faculty; a faculty recommendation may be required. [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
-| **Photonics Summer Camp (PSC)** | 4 weeks | Not stated on the page | Hands-on photonics research projects |
-| **Applied Mathematics School (AMS)** | 1 week | Undergraduate and master's students | Introduction to applied maths and computational science research |
-| **Saudi Summer Internship (SSI)** | 6 to 10 weeks | **Saudi students and recent graduates only** | Not open to international applicants |
+| **[Microelectronics Winter Camp (MEWC)](https://cemse.kaust.edu.sa/microelectronicscamp)** | 6 weeks | Bachelor's students in at least their penultimate year, bachelor's graduates, or master's students in electrical engineering, physics, mathematics, materials science, bioengineering or related fields. Successful candidates typically have **GPA above 3.50**. TOEFL iBT 79 or IELTS 6.0 recommended | **2027 edition: 4 Jan to 11 Feb 2027, applications already under review.** Expect the next window around September. Fully sponsored: stipend, free on-campus accommodation, visa and logistics support. Package is CV, transcripts in English, passport copy, and interviews with faculty; a faculty recommendation may be required |
+| **[Photonics Summer Camp (PSC)](https://cemse.kaust.edu.sa/photonicscamp)** | 4 weeks | Fresh graduates, senior undergraduates or current master's students in electrical engineering, physics, materials science, optoelectronics and related fields. **GPA 3.5/4.00 or higher**, strong English, strong research motivation | **2026 edition ran 1 to 30 July 2026.** Fully sponsored research internship. No 2027 dates published yet. Package is CV, official transcripts in English, passport copy, and interviews with KAUST faculty and administration |
+| **[Applied Mathematics School (AMS)](https://cemse.kaust.edu.sa/amfs)** | 1 week | Undergraduate and master's students, for advanced topics in applied mathematics, computational science and statistics | ⚠️ **The official page is behind.** It still advertises the **30 Nov to 4 Dec 2025** edition and says the 2026 cycle "will be announced in summer 2026". Several third-party sites report a 2026 edition on 30 Nov to 4 Dec 2026 with a 10 September 2026 deadline, which the official page does not confirm. Treat the dates as unconfirmed and watch the official page. Fully sponsored. Package is CV, official transcripts in English, passport copy |
+| **[Saudi Summer Internship (SSI)](https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi)** | 6 to 10 weeks | **Saudi university students and recent graduates only.** Not open to international applicants | **2026 edition ran 15 June to 6 August 2026; registration is closed** and applicants are notified in May. Covers applied mathematics and computational science, computer science, electrical and computer engineering, and statistics. Package is CV, transcripts in English, **national ID**, and KAUST Admissions review. The [apply page](https://cemse.kaust.edu.sa/ssi/apply-ssi) asks you to name **three CEMSE faculty in order of preference**, then faculty review, a faculty or staff interview, and an administration interview |
 
 MEWC explicitly excludes currently enrolled KAUST students, KAUST alumni, and anyone currently in or already holding a PhD.
 
