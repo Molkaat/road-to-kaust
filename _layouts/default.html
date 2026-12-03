@@ -29,7 +29,9 @@
   </div>
 </header>
 
+{% unless page.url == '/' or page.url == '/index.html' %}
 <div class="deadline"><div class="wrap"><strong>Fall 2027 applications close 3 January 2027.</strong> Fully funded. <a href="{{ '/programs/graduate.html' | relative_url }}">What you need &rarr;</a></div></div>
+{% endunless %}
 
 <main id="content" class="wrap content">
 {{ content }}
@@ -37,7 +39,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p>Not affiliated with, endorsed by, or produced by KAUST. Every entry links to an official source and shows when it was last checked. Confirm any date with the official page before relying on it.</p>
+    <p>Not affiliated with KAUST. Every entry links to an official source and shows when it was last checked.</p>
     <p class="muted">Maintained by <a href="https://github.com/Molkaat">Molka Trabelsi</a> · Content licensed CC BY 4.0 · <a href="https://github.com/Molkaat/road-to-kaust/issues/new/choose">Report something out of date</a></p>
   </div>
 </footer>

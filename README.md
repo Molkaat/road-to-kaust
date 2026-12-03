@@ -7,7 +7,7 @@
 <p>Admission, funding, internships and research visits at King Abdullah University of Science and Technology (Thuwal, Saudi Arabia), compiled for applicants in machine learning, computer science and engineering, with particular attention to candidates from the MENA region and Africa.</p>
 
 <p>
-<img src="https://img.shields.io/badge/last%20checked-2%20Dec%202026-brightgreen" alt="Last checked">
+<img src="https://img.shields.io/badge/last%20checked-3%20Dec%202026-brightgreen" alt="Last checked">
 <img src="https://img.shields.io/badge/open%20now-5%20listings-success" alt="Open now">
 <img src="https://img.shields.io/badge/sources-official%20only-blue" alt="Sources">
 <img src="https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey" alt="License">
@@ -58,7 +58,7 @@
 | **CEMSE Visiting Student** | Undergrad and grad | Research visit, up to 6 months | Rolling, email a professor | 🟢 Open | [Faculty areas](https://cemse.kaust.edu.sa/node/7003) |
 | **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week funded school | ⚠️ Unconfirmed, official page still shows 2025 | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/amfs) |
 | **Photonics Summer Camp (PSC)** | Fresh grads, senior undergrad, master's, GPA 3.5+ | 4-week funded internship | 2026 ran 1 to 30 Jul; no 2027 dates yet | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/photonicscamp) |
-| **Microelectronics Winter Camp 2027** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp, 4 Jan to 11 Feb 2027 | Under review | 🔴 Closed, reopens ~Sep | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
+| **Microelectronics Winter Camp** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp | Passed for the Jan 2027 edition, next window expected ~Sep 2027 | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
 | **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | 2026 ran 15 Jun to 6 Aug; registration closed | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
 
@@ -139,7 +139,7 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 | 👤 **Firsthand** | One participant's account, kept in [my-experience.md](my-experience.md) | True for that person, not a rule |
 | ⚠️ **Unconfirmed** | Reported by press or third parties, or contradicted by another official page | Indicative only. Do not plan around it |
 
-Anything unlabelled is Official. Currently the only ⚠️ Unconfirmed item is the MenaML acceptance rate, which is our arithmetic rather than a published figure.
+Anything unlabelled is Official. The ⚠️ Unconfirmed items right now are the Applied Mathematics School dates, which the official page has not published, and the MenaML acceptance rate in the firsthand notes, which is our own arithmetic.
 
 ---
 
@@ -175,7 +175,7 @@ If you have been through any KAUST program, a review of one page is a real contr
 
 ## Disclaimer
 
-This repository is **not affiliated with, endorsed by, or produced by KAUST**. It is maintained by [Molka Trabelsi](https://github.com/Molkaat), PhD researcher at IETR, Universite de Rennes, who is not a KAUST student or employee. Everything here is either linked to an official KAUST source or clearly marked as personal experience. Confirm any date with the official page or with `admissions@kaust.edu.sa` before relying on it.
+This repository is **not affiliated with, endorsed by, or produced by KAUST**. It is maintained by [Molka Trabelsi](https://github.com/Molkaat), PhD researcher at IETR, Université de Rennes, who is not a KAUST student or employee. Everything here is either linked to an official KAUST source or clearly marked as personal experience. Confirm any date with the official page or with `admissions@kaust.edu.sa` before relying on it.
 
 Content licensed [CC BY 4.0](LICENSE).
 

@@ -4,7 +4,7 @@ Every other file in this repo is sourced from official KAUST pages. **This file 
 
 ## Context
 
-I attended the **MenaML Winter School** at KAUST, 24 to 29 January 2026, the second edition of the school and the first hosted at KAUST. I am a PhD researcher at IETR, Universite de Rennes, working on generative models for semantic communication. I have not been a KAUST student or employee.
+I attended the **MenaML Winter School** at KAUST, 24 to 29 January 2026, the second edition of the school and the first hosted at KAUST. I am a PhD researcher at IETR, Université de Rennes, working on generative models for semantic communication. I have not been a KAUST student or employee.
 
 ## How selective it was
 
