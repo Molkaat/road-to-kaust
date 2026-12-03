@@ -33,7 +33,11 @@ Fully funded MS, PhD, internships and research visits &mdash; for applicants in 
 
 ---
 
-![The KAUST application year: VSRP and visiting student open all year, MS/MS-PhD/PhD applications open 28 September and close 3 January, decisions 25 February, semester starts 29 August](assets/kaust-timeline.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kaust-timeline.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/kaust-timeline-light.png">
+  <img alt="The KAUST application year: VSRP and visiting student open all year, MS/MS-PhD/PhD applications open 28 September and close 3 January, decisions 25 February, semester starts 29 August" src="assets/kaust-timeline.png">
+</picture>
 
 ---
 

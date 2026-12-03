@@ -2,9 +2,16 @@ from PIL import Image, ImageDraw, ImageFont
 from datetime import date
 import sys
 OUT=sys.argv[1] if len(sys.argv)>1 else "kaust-timeline.png"
+THEME=sys.argv[2] if len(sys.argv)>2 else "dark"
 W,H=1600,930
-BG=(13,27,42); FG=(241,245,249); MUT=(148,163,184); GRID=(31,51,71)
-GREEN=(52,199,123); AMBER=(251,191,36); GREY=(99,118,138); BLUE=(96,165,250)
+if THEME=="light":
+    BG=(255,255,255); FG=(15,34,51); MUT=(78,101,124); GRID=(224,233,241)
+    GREEN=(10,107,67); AMBER=(146,98,0); GREY=(110,128,146); BLUE=(29,95,168)
+    ACCENT=(12,122,105); BARTXT=(255,255,255)
+else:
+    BG=(13,27,42); FG=(241,245,249); MUT=(148,163,184); GRID=(31,51,71)
+    GREEN=(52,199,123); AMBER=(251,191,36); GREY=(99,118,138); BLUE=(96,165,250)
+    ACCENT=(56,189,166); BARTXT=(10,25,35)
 img=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(img)
 F="/usr/share/fonts/truetype/dejavu/DejaVuSans%s.ttf"
 def f(s,b=False): return ImageFont.truetype(F%("-Bold" if b else ""),s)
@@ -12,7 +19,7 @@ def tw(t,ft): return d.textlength(t,font=ft)
 L,R=430,W-80
 t0,t1=date(2026,9,1),date(2027,8,31); span=(t1-t0).days
 def x(dt): return L+int((dt-t0).days/span*(R-L))
-d.rectangle([0,0,W,8],fill=(56,189,166))
+d.rectangle([0,0,W,8],fill=ACCENT)
 d.text((70,48),"The KAUST application year",font=f(52,True),fill=FG)
 d.text((70,114),"Every route, every window, on one timeline",font=f(28),fill=MUT)
 TOP=230; BOT=820
@@ -20,11 +27,11 @@ for (yy,m),nm in zip([(2026,9),(2026,10),(2026,11),(2026,12),(2027,1),(2027,2),(
                      ["Sep","Oct","Nov","Dec","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug"]):
     px=x(date(yy,m,1)); d.line([px,TOP,px,BOT],fill=GRID,width=1)
     d.text((px+8,TOP-36),nm,font=f(23,True),fill=MUT)
-    if m in (9,1): d.text((px+8,TOP-62),str(yy),font=f(19),fill=(88,103,123))
+    if m in (9,1): d.text((px+8,TOP-62),str(yy),font=f(19),fill=MUT)
 def bar(a,b,yy,col,txt):
     x1,x2=x(a),x(b); d.rounded_rectangle([x1,yy+6,x2,yy+54],radius=11,fill=col)
     ft=f(20,True)
-    if tw(txt,ft)+32<=x2-x1: d.text((x1+16,yy+20),txt,font=ft,fill=(10,25,35))
+    if tw(txt,ft)+32<=x2-x1: d.text((x1+16,yy+20),txt,font=ft,fill=BARTXT)
     elif x2+16+tw(txt,ft)<R: d.text((x2+16,yy+20),txt,font=ft,fill=col)
     else: d.text((x1-16-tw(txt,ft),yy+20),txt,font=ft,fill=col)
 def mark(dt,yy,txt,col,lvl=0):
@@ -51,6 +58,6 @@ def c(yy):
     bar(date(2027,1,4),date(2027,2,11),yy,BLUE,"CAMP RUNS")
     mark(date(2026,9,15),yy,"applications opened ~Sep",GREY,0)
 row("Microelectronics camp","6 weeks, GPA 3.5+",c)
-d.text((70,H-58),"All dates from official KAUST pages. Verified 2 December 2026.",font=f(22),fill=MUT)
-s2="github.com/Molkaat/road-to-kaust"; d.text((W-80-tw(s2,f(22,True)),H-58),s2,font=f(22,True),fill=(56,189,166))
+d.text((70,H-58),"All dates from official KAUST pages. Verified 3 December 2026.",font=f(22),fill=MUT)
+s2="github.com/Molkaat/road-to-kaust"; d.text((W-80-tw(s2,f(22,True)),H-58),s2,font=f(22,True),fill=ACCENT)
 img.save(OUT,"PNG",optimize=True); print("saved",OUT)
