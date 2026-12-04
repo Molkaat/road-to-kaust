@@ -31,6 +31,7 @@
 <script>/* set theme before paint, so there is no flash of the wrong mode */
 (function(){try{var t=localStorage.getItem('rtk-theme');if(!t){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 {% if page.url contains 'FAQ' %}{% include faq-schema.html %}{% endif %}
+{% if site.goatcounter and site.goatcounter != "" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"{{ site.title }}","url":"{{ site.url }}{{ site.baseurl }}/","description":"{{ site.description | strip_newlines | truncate: 200 }}"}
 </script>

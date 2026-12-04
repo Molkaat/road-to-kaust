@@ -73,7 +73,13 @@ a:hover{text-decoration:underline}
 .nav>a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--link);
   transform:scaleX(0);transform-origin:left;transition:transform .22s cubic-bezier(.4,0,.2,1)}
 .nav>a:hover::after{transform:scaleX(1)}
-.btn-gh{border:1px solid var(--line2);padding:7px 14px;border-radius:var(--r-pill);color:var(--fg)!important;font-weight:600}
+.btn-gh{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);padding:7px 13px;
+  border-radius:var(--r-pill);color:var(--fg)!important;font-weight:600}
+.star-ico{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;flex:none}
+.btn-gh:hover .star-ico{fill:var(--amber);stroke:var(--amber)}
+.stars{font-variant-numeric:tabular-nums;font-size:12.5px;font-weight:700;color:var(--mut);
+  background:var(--surf);border-radius:var(--r-pill);padding:1px 7px;margin-inline-start:1px}
+.btn-gh:hover .stars{color:var(--fg)}
 .btn-gh::after{display:none}
 .btn-gh:hover{border-color:var(--link);background:var(--surf)}
 .theme-btn{background:none;border:1px solid var(--line2);border-radius:var(--r-pill);width:34px;height:34px;
@@ -398,8 +404,22 @@ tr[hidden]{display:none}
 [lang="ar"] code,[lang="ar"] .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 
 /* Arabic nav labels run longer than the English ones: tighten just above the mobile breakpoint */
-@media (max-width:980px){
-  [lang="ar"] .nav{gap:14px}
-  [lang="ar"] .nav>a{font-size:14px}
+@media (max-width:1000px){
+  .nav{gap:14px}
+  .nav>a{font-size:14px}
+  .btn-gh{padding:7px 11px}
+  .btn-gh .stars{display:none}
 }
 
+/* Star prompt at the end of the contribute page */
+.starbox{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:var(--s3);
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);padding:var(--s3) var(--s4);box-shadow:var(--lift)}
+.starbox h2{margin:0 0 4px;font-size:21px;letter-spacing:-.01em}
+.starbox p{margin:0;color:var(--mut);font-size:15px;max-width:62ch}
+.star-big{width:38px;height:38px;flex:none;fill:none;stroke:var(--amber);stroke-width:1.5;stroke-linejoin:round}
+.starbox .btn{white-space:nowrap}
+.starbox .stars{margin-inline-start:9px;background:rgba(0,0,0,.14);color:inherit}
+@media (max-width:760px){
+  .starbox{grid-template-columns:1fr;text-align:center;justify-items:center;gap:var(--s2);padding:var(--s3)}
+  .starbox p{font-size:14.5px}
+}

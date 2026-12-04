@@ -123,3 +123,29 @@
     apply('all');
   }
 })();
+
+/* GitHub star count. Cached for six hours so a visitor asks the API at most
+   four times a day, and silently absent if the request fails. */
+(function () {
+  var els = document.querySelectorAll('[data-stars]');
+  if (!els.length || !window.fetch) return;
+  var KEY = 'rtk-stars', TTL = 6 * 60 * 60 * 1000;
+  function paint(n) {
+    Array.prototype.forEach.call(els, function (e) {
+      e.textContent = n.toLocaleString(document.documentElement.lang || 'en');
+      e.hidden = false;
+    });
+  }
+  try {
+    var c = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (c && typeof c.n === 'number' && Date.now() - c.t < TTL) { paint(c.n); return; }
+  } catch (e) {}
+  fetch('https://api.github.com/repos/Molkaat/road-to-kaust')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || typeof d.stargazers_count !== 'number') return;
+      paint(d.stargazers_count);
+      try { localStorage.setItem(KEY, JSON.stringify({ n: d.stargazers_count, t: Date.now() })); } catch (e) {}
+    })
+    .catch(function () {});
+})();

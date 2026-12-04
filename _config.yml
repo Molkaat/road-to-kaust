@@ -29,6 +29,10 @@ relative_links:
 
 # Apply our layout to every page. Without this, Jekyll converts the markdown
 # but serves it with no layout and no stylesheet, so pages look unstyled.
+# Visit counting. Sign up at https://goatcounter.com, then put your code here
+# (just the code, not the full URL). Empty means no analytics script is loaded.
+goatcounter: ""
+
 defaults:
   # site-wide: every page gets the custom layout
   - scope:
