@@ -70,10 +70,3 @@ Neither. It is in **Thuwal**, on the Red Sea coast north of Jeddah, roughly an h
 
 **Do I need to speak Arabic?**
 No. Teaching and research are in English. KAUST reports 120+ nationalities on campus.
-
-**Is MenaML at KAUST again in 2027?**
-No. The 2027 edition is at Koc University in Istanbul, 29 June to 4 July 2027. The 2026 edition was the one at KAUST.
-
-**How hard is it to get into MenaML?**
-For the 2026 edition, 300 researchers were selected from more than 2,300 applicants, roughly 13%, through a nomination process based on scientific merit and research capability.
-Source: https://www.kaust.edu.sa/news/kaust-collaboration-mcit-mena-machine-learning-winter-school
