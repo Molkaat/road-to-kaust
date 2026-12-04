@@ -259,8 +259,10 @@ pre code{background:none;padding:0}
   .nav.open{transform:none;opacity:1;pointer-events:auto}
   .nav>a{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
   .nav>a::after{display:none}
-  .btn-gh{margin-top:14px;text-align:center}
-  .theme-btn{position:absolute;right:76px;top:-48px;border:0}
+  .btn-gh{display:none}
+  .theme-btn{border:0}
+  [dir="rtl"] .menu-btn{margin-left:0;margin-right:auto}
+  [dir="rtl"] .theme-btn{right:auto;left:76px}
   .hero{padding:var(--s5) 0 var(--s4)}
   .section,.contribute{padding:var(--s5) 0}
   .cta .btn{flex:1 1 100%;text-align:center}
@@ -353,3 +355,51 @@ tr[hidden]{display:none}
 .gaps table{min-width:620px}
 .gaps td:last-child{text-align:right}
 @media (max-width:620px){ .sec-edit{float:none;display:inline-block;margin:8px 0 0} }
+
+/* ---------- Arabic and right-to-left ----------
+   One block, applied to every Arabic page. Physical properties are mirrored;
+   anything already written with logical properties needs nothing. */
+[lang="ar"]{
+  font-family:"Noto Sans Arabic","Noto Naskh Arabic","Segoe UI",Tahoma,var(--sans);
+  line-height:1.85;
+}
+[lang="ar"] h1,[lang="ar"] h2,[lang="ar"] h3,[lang="ar"] .sec-title{letter-spacing:0;line-height:1.4}
+[lang="ar"] .hero h1{font-size:clamp(1.9rem,4.8vw,3.1rem)}
+[lang="ar"] .eyebrow{letter-spacing:.04em}
+[lang="ar"] .pill,[lang="ar"] thead th{letter-spacing:0}
+
+.lang-btn{border:1px solid var(--line2);border-radius:var(--r-pill);min-width:34px;height:34px;
+  display:inline-grid;place-items:center;color:var(--mut);font-size:13px;font-weight:700;padding:0 9px}
+.lang-btn:hover{color:var(--link);border-color:var(--link);text-decoration:none}
+.lang-btn::after{display:none}
+
+[dir="rtl"] .nav{margin-left:0;margin-right:auto}
+[dir="rtl"] .trust li{text-align:right}
+[dir="rtl"] .brand{flex-direction:row-reverse}
+[dir="rtl"] .nav>a::after{transform-origin:right}
+[dir="rtl"] .facts div,[dir="rtl"] .foot-grid{text-align:right}
+[dir="rtl"] .facts dd{text-align:left}
+[dir="rtl"] .path .p-end{text-align:left;align-items:flex-start}
+[dir="rtl"] .path .p-txt{text-align:right}
+[dir="rtl"] .path::after{content:"←";right:auto;left:12px;transform:translateX(4px)}
+[dir="rtl"] .path:hover::after{transform:none}
+[dir="rtl"] .path:hover .p-txt b,[dir="rtl"] .path:hover .p-txt em{transform:translateX(-3px)}
+[dir="rtl"] .card-go span{transform:scaleX(-1)}
+[dir="rtl"] .card:hover .card-go span{transform:scaleX(-1) translateX(4px)}
+[dir="rtl"] .sec-edit{float:left}
+[dir="rtl"] .prose,[dir="rtl"] .prose ul,[dir="rtl"] .prose ol{text-align:right}
+[dir="rtl"] .prose ul,[dir="rtl"] .prose ol,[dir="rtl"] .rules{padding-left:0;padding-right:1.3em}
+[dir="rtl"] .prose blockquote{border-left:1px solid var(--line);border-right:4px solid var(--amber);
+  border-radius:var(--r-m) 0 0 var(--r-m)}
+[dir="rtl"] th,[dir="rtl"] td{text-align:right}
+[dir="rtl"] .gaps td:last-child{text-align:left}
+[dir="rtl"] .skip:focus{left:auto;right:10px}
+/* latin terms kept inside Arabic text must not break the line direction */
+[lang="ar"] code,[lang="ar"] .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* Arabic nav labels run longer than the English ones: tighten just above the mobile breakpoint */
+@media (max-width:980px){
+  [lang="ar"] .nav{gap:14px}
+  [lang="ar"] .nav>a{font-size:14px}
+}
+

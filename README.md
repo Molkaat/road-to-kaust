@@ -13,6 +13,8 @@ Fully funded MS, PhD, internships and research visits &mdash; for applicants in 
 
 <p><a href="https://molkaat.github.io/road-to-kaust/"><strong>Read it as a website &rarr;</strong></a></p>
 
+<p lang="ar" dir="rtl"><a href="https://molkaat.github.io/road-to-kaust/ar/"><strong>اقرأه بالعربية &larr;</strong></a></p>
+
 </div>
 
 > ### ⏰ Closing next: **3 January 2027**

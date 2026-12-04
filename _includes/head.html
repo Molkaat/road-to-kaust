@@ -1,7 +1,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- assign ttl = page.title | default: site.title -%}
+{%- if page.lang == 'ar' -%}
+<title>{% if page.url == '/ar/' %}Road to KAUST | تدريب ممول ومواعيد الماجستير والدكتوراه{% else %}{{ ttl }} | Road to KAUST{% endif %}</title>
+{%- else -%}
 <title>{% if page.url == '/' %}Road to KAUST | Funded internships, MS and PhD deadlines{% else %}{{ ttl }} | Road to KAUST{% endif %}</title>
+{%- endif -%}
 <meta name="description" content="{{ page.description | default: site.description | strip_newlines | truncate: 158 }}">
 {% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -12,6 +16,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image" content="{{ '/assets/social-preview.png' | absolute_url }}">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="{% if page.lang == 'ar' %}ar_SA{% else %}en_US{% endif %}">
+{% unless page.no_lang %}{% if page.lang == 'ar' %}{% assign enurl = page.url | remove_first: '/ar' %}{% assign arurl = page.url %}{% else %}{% assign enurl = page.url %}{% assign arurl = '/ar' | append: page.url %}{% endif %}
+<link rel="alternate" hreflang="en" href="{{ enurl | absolute_url }}">
+<link rel="alternate" hreflang="ar" href="{{ arurl | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ enurl | absolute_url }}">{% endunless %}
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d1b2a" media="(prefers-color-scheme: dark)">

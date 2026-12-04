@@ -30,28 +30,14 @@ relative_links:
 # Apply our layout to every page. Without this, Jekyll converts the markdown
 # but serves it with no layout and no stylesheet, so pages look unstyled.
 defaults:
+  # site-wide: every page gets the custom layout
   - scope:
       path: ""
     values:
       layout: default
 
-include:
-  - google229c602f55dc5395.html   # Search Console ownership proof; must stay served
-
-exclude:
-  - .github/
-  - "*.zip"
-  - _config.yml
-  - _preview_home.html      # local render used for visual testing
-  - _preview_inner.html
-  - README.md               # the repository README, not a page of the site
-  - CONTRIBUTING.md         # linked on GitHub, where contributors act
-  - LICENSE
-  - assets/make_timeline.py
-
-# Per-page SEO. Kept in config rather than front matter so the markdown files
-# stay readable on GitHub, where YAML front matter renders as a table.
-defaults:
+  # English per-page SEO. Kept here rather than in front matter so the markdown
+  # files stay readable on GitHub, where YAML front matter renders as a table.
   - scope: {path: "programs/graduate.md"}
     values:
       title: "KAUST MS, MS/PhD and PhD: deadlines, funding and requirements"
@@ -106,3 +92,75 @@ defaults:
     values:
       title: "MenaML Winter School 2026 at KAUST: a participant's account"
       description: "What the MenaML Winter School at KAUST was actually like in January 2026: selection, the week itself, the Arabic hallucination challenge, what it cost and the visa."
+
+  # Arabic translation: everything under ar/ is right-to-left, with its own SEO
+  # everything under ar/ is Arabic and right-to-left
+  - scope: {path: "ar"}
+    values:
+      lang: ar
+      dir: rtl
+  - scope: {path: "ar/FAQ.md"}
+    values:
+      title: "أسئلة شائعة عن التقديم في KAUST"
+      description: "أكثر الأسئلة تكراراً عن التقديم في جامعة KAUST، وإجابة كل سؤال مع مصدره الرسمي: لا رسوم تقديم، لا GRE، والمنحة تلقائية مع القبول."
+  - scope: {path: "ar/programs/graduate.md"}
+    values:
+      title: "الماجستير والدكتوراه في KAUST: المواعيد والتمويل والشروط"
+      description: "القبول في الدراسات العليا بجامعة KAUST لخريف 2027: الموعد النهائي 3 يناير، ومنحة تغطي الرسوم وراتباً من 20 إلى 30 ألف دولار سنوياً، وشروط المعدل واللغة."
+  - scope: {path: "ar/programs/vsrp.md"}
+    values:
+      title: "تدريب VSRP في KAUST: الشروط والراتب وطريقة التقديم"
+      description: "برنامج الطالب الزائر الباحث في KAUST: ألف دولار شهرياً مع التذاكر والسكن، من شهرين إلى ستة أشهر، معدل 3.5، والتقديم مفتوح طوال السنة."
+  - scope: {path: "ar/programs/visiting-student.md"}
+    values:
+      title: "الطالب الزائر في KAUST: زيارات بحثية قصيرة"
+      description: "زيارات بحثية قصيرة في KAUST من أيام إلى ستة أشهر، تُرتَّب مباشرة مع عضو هيئة تدريس في CEMSE، والفرق بينها وبين VSRP."
+  - scope: {path: "ar/programs/schools-and-camps.md"}
+    values:
+      title: "معسكرات ومدارس KAUST: MEWC وPSC وAMS وSSI"
+      description: "معسكرات ومدارس ممولة في KAUST مع المواعيد والشروط والروابط الرسمية، ومعلومات عن تأشيرة الزيارات القصيرة."
+  - scope: {path: "ar/application/checklist.md"}
+    values:
+      title: "قائمة تحقق للتقديم في KAUST قبل 3 يناير 2027"
+      description: "قائمة مؤرّخة بالعد التنازلي من موعد خريف 2027: المعرّفون، كشوف الدرجات، اختبار اللغة، خطاب الدوافع، ومهلة السبعة أيام للتوصيات."
+  - scope: {path: "ar/application/statement-of-purpose.md"}
+    values:
+      title: "خطاب الدوافع في KAUST: كيف تستخدم الـ750 كلمة"
+      description: "توزيع الكلمات في خطاب الدوافع المطلوب في KAUST، وكيف تذكر أعضاء هيئة التدريس، وماذا تفعل إذا كان معدلك أقل من المتوسط المعلن."
+  - scope: {path: "ar/application/cv.md"}
+    values:
+      title: "السيرة الذاتية للتقديم في KAUST: الأقسام الخمسة"
+      description: "تطلب KAUST سيرة ذاتية بخمسة أقسام محددة. ماذا يوضع في كل قسم وما الذي يُستبعد."
+  - scope: {path: "ar/application/recommendation-letters.md"}
+    values:
+      title: "خطابات التوصية في KAUST: ثلاثة معرّفين ومهلة سبعة أيام"
+      description: "تأخذ KAUST ثلاثة معرّفين يرسلون خطاباتهم مباشرة خلال سبعة أيام من الموعد النهائي. من تختار وكيف تطلب ومتى تذكّر."
+  - scope: {path: "ar/application/emailing-professors.md"}
+    values:
+      title: "مراسلة أساتذة KAUST: الرسالة التي يُرد عليها"
+      description: "كيف تراسل عضو هيئة تدريس في KAUST بخصوص زيارة بحثية: ماذا تضع في كل فقرة، وكم تكون طويلة، ومتى تذكّر."
+  - scope: {path: "ar/experiences/menaml-2026-molka.md"}
+    values:
+      title: "مدرسة MenaML الشتوية 2026 في KAUST: رواية مشاركة"
+      description: "كيف كان أسبوع مدرسة MenaML الشتوية في KAUST في يناير 2026: الاختيار، والمحاضرات، وتحدي الهلوسة بالعربية، والتكلفة، والتأشيرة بجواز تونسي."
+  - scope: {path: "ar/experiences/index.md"}
+    values:
+      title: "تجارب شخصية من داخل KAUST"
+      description: "روايات شخصية موقّعة عن برامج KAUST، مفصولة عن المعلومات الرسمية. تجربة واحدة حتى الآن وستة ينقصها، منها VSRP وبرامج الدرجات."
+
+include:
+  - google229c602f55dc5395.html   # Search Console ownership proof; must stay served
+
+exclude:
+  - .github/
+  - "*.zip"
+  - _config.yml
+  - _preview_home.html      # local render used for visual testing
+  - _preview_inner.html
+  - README.md               # the repository README, not a page of the site
+  - CONTRIBUTING.md         # linked on GitHub, where contributors act
+  - LICENSE
+  - assets/make_timeline.py
+
+# Per-page SEO. Kept in config rather than front matter so the markdown files
+# stay readable on GitHub, where YAML front matter renders as a table.

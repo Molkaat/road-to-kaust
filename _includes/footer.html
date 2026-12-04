@@ -1,5 +1,33 @@
 <footer class="foot">
   <div class="wrap foot-grid">
+{% if page.lang == 'ar' %}
+    <div>
+      <div class="brand foot-brand">{% include logo.svg %}<span class="brand-text">Road to <b>KAUST</b></span></div>
+      <p class="muted">دليل مستقل يبنيه المجتمع لكل طريق يؤدي إلى KAUST.</p>
+    </div>
+    <div>
+      <h2>الطرق</h2>
+      <a href="{{ '/ar/programs/graduate.html' | relative_url }}">ماجستير ودكتوراه</a>
+      <a href="{{ '/ar/programs/vsrp.html' | relative_url }}">تدريب VSRP</a>
+      <a href="{{ '/ar/programs/visiting-student.html' | relative_url }}">الزيارات البحثية</a>
+      <a href="{{ '/ar/programs/schools-and-camps.html' | relative_url }}">المدارس والمعسكرات</a>
+    </div>
+    <div>
+      <h2>التقديم</h2>
+      <a href="{{ '/ar/application/checklist.html' | relative_url }}">قائمة التحقق</a>
+      <a href="{{ '/ar/application/statement-of-purpose.html' | relative_url }}">خطاب الدوافع</a>
+      <a href="{{ '/ar/application/cv.html' | relative_url }}">السيرة الذاتية</a>
+      <a href="{{ '/ar/application/recommendation-letters.html' | relative_url }}">خطابات التوصية</a>
+    </div>
+    <div>
+      <h2>هذا المشروع</h2>
+      <a href="{{ '/ar/FAQ.html' | relative_url }}">أسئلة شائعة</a>
+      <a href="{{ '/ar/experiences/' | relative_url }}">تجارب شخصية</a>
+      <a href="{{ '/ar/contribute/' | relative_url }}">شارك بمعلومة</a>
+      <a href="https://github.com/Molkaat/road-to-kaust/issues/new/choose">أبلغ عن خطأ</a>
+      <a href="https://github.com/Molkaat/road-to-kaust">المصدر على GitHub</a>
+    </div>
+{% else %}
     <div>
       <div class="brand foot-brand">{% include logo.svg %}<span class="brand-text">Road to <b>KAUST</b></span></div>
       <p class="muted">An independent, community-maintained guide to every route into KAUST.</p>
@@ -26,9 +54,15 @@
       <a href="https://github.com/Molkaat/road-to-kaust/issues/new/choose">Report something wrong</a>
       <a href="https://github.com/Molkaat/road-to-kaust">Source on GitHub</a>
     </div>
+{% endif %}
   </div>
   <div class="wrap legal">
+{% if page.lang == 'ar' %}
+    <p><strong>مشروع مستقل.</strong> غير تابع لجامعة الملك عبدالله للعلوم والتقنية (KAUST) ولا معتمد منها ولا صادر عنها. تديره <a href="https://github.com/Molkaat">ملكة الطرابلسي</a> (ليست طالبة ولا موظفة في KAUST). كل معلومة هنا مرتبطة بمصدر رسمي ومعها تاريخ آخر تحقّق منها. تأكّد من أي تاريخ في الصفحة الرسمية قبل أن تبني عليه.</p>
+    <p class="muted">المحتوى منشور برخصة CC BY 4.0 · آخر تحقّق 3 ديسمبر 2026</p>
+{% else %}
     <p><strong>Independent project.</strong> Not affiliated with, endorsed by, or produced by King Abdullah University of Science and Technology. Maintained by <a href="https://github.com/Molkaat">Molka Trabelsi</a>, who is not a KAUST student or employee. Every entry links to an official source and shows when it was last checked. Confirm any date with the official page before relying on it.</p>
     <p class="muted">Content licensed CC BY 4.0 · Last verified 3 December 2026</p>
+{% endif %}
   </div>
 </footer>

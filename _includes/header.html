@@ -1,4 +1,4 @@
-<a class="skip" href="#content">Skip to content</a>
+<a class="skip" href="#content">{% if page.lang == 'ar' %}تخطَّ إلى المحتوى{% else %}Skip to content{% endif %}</a>
 <header class="topbar" id="top">
   <div class="wrap bar">
     <a class="brand" href="{{ '/' | relative_url }}">
@@ -6,31 +6,43 @@
       <span class="brand-text">Road to <b>KAUST</b></span>
     </a>
 
-    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-
     <nav id="nav" class="nav">
+{% if page.lang == 'ar' %}
+      <a href="{{ '/ar/programs/graduate.html' | relative_url }}">ماجستير ودكتوراه</a>
+      <a href="{{ '/ar/programs/vsrp.html' | relative_url }}">التدريب</a>
+      <a href="{{ '/ar/programs/schools-and-camps.html' | relative_url }}">المدارس</a>
+      <a href="{{ '/ar/application/checklist.html' | relative_url }}">التقديم</a>
+      <a href="{{ '/ar/FAQ.html' | relative_url }}">أسئلة شائعة</a>
+      <a href="{{ '/ar/contribute/' | relative_url }}">شارك</a>
+{% else %}
       <a href="{{ '/programs/graduate.html' | relative_url }}">MS &amp; PhD</a>
       <a href="{{ '/programs/vsrp.html' | relative_url }}">Internships</a>
       <a href="{{ '/programs/schools-and-camps.html' | relative_url }}">Schools</a>
       <a href="{{ '/application/checklist.html' | relative_url }}">Apply</a>
       <a href="{{ '/FAQ.html' | relative_url }}">FAQ</a>
       <a href="{{ '/contribute/' | relative_url }}">Contribute</a>
-      <button class="theme-btn" type="button" aria-label="Switch colour mode" title="Switch colour mode">
-        <svg viewBox="0 0 24 24" class="i-sun" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9"/></g></svg>
-        <svg viewBox="0 0 24 24" class="i-moon" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 1 1 9.8 4a6.6 6.6 0 0 0 10.2 10.2z"/></svg>
-      </button>
-      <a class="btn-gh" href="https://github.com/Molkaat/road-to-kaust">GitHub</a>
+{% endif %}
     </nav>
+
+    {% unless page.no_lang %}{% if page.lang == 'ar' %}{% assign other = page.url | remove_first: '/ar' %}{% else %}{% assign other = '/ar' | append: page.url %}{% endif %}
+    <a class="lang-btn" href="{{ other | relative_url }}" lang="{% if page.lang == 'ar' %}en{% else %}ar{% endif %}"
+       title="{% if page.lang == 'ar' %}English{% else %}العربية{% endif %}">{% if page.lang == 'ar' %}EN{% else %}ع{% endif %}</a>{% endunless %}
+    <button class="theme-btn" type="button" aria-label="{% if page.lang == 'ar' %}تبديل الوضع الليلي{% else %}Switch colour mode{% endif %}" title="{% if page.lang == 'ar' %}تبديل الوضع الليلي{% else %}Switch colour mode{% endif %}">
+      <svg viewBox="0 0 24 24" class="i-sun" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9"/></g></svg>
+      <svg viewBox="0 0 24 24" class="i-moon" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 1 1 9.8 4a6.6 6.6 0 0 0 10.2 10.2z"/></svg>
+    </button>
+    <a class="btn-gh" href="https://github.com/Molkaat/road-to-kaust">GitHub</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="{% if page.lang == 'ar' %}القائمة{% else %}Menu{% endif %}">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
 <div class="deadline" role="status">
   <div class="wrap">
     <span class="dot" aria-hidden="true"></span>
-    <strong>Fall 2027 applications close 3 January 2027</strong>
-    <span class="count" data-countdown="2027-01-03">counting down&hellip;</span>
-    <a href="{{ '/programs/graduate.html' | relative_url }}">What you need &rarr;</a>
+    {% if page.lang == 'ar' %}<strong>التقديم لخريف 2027 يُغلق في 3 يناير 2027</strong>{% else %}<strong>Fall 2027 applications close 3 January 2027</strong>{% endif %}
+    <span class="count" data-countdown="2027-01-03">{% if page.lang == 'ar' %}جارٍ العد&hellip;{% else %}counting down&hellip;{% endif %}</span>
+    {% if page.lang == 'ar' %}<a href="{{ '/ar/programs/graduate.html' | relative_url }}">ما تحتاجه &larr;</a>{% else %}<a href="{{ '/programs/graduate.html' | relative_url }}">What you need &rarr;</a>{% endif %}
   </div>
 </div>

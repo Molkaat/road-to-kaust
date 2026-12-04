@@ -42,11 +42,19 @@
     var now = new Date();
     var days = (Date.UTC(+p[0], p[1] - 1, +p[2]) -
                 Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000;
-    if (days > 1) el.textContent = days + ' days left';
+    var ar = document.documentElement.lang === 'ar';
+    if (ar) {
+      if (days > 10) el.textContent = days + ' يوماً متبقياً';
+      else if (days > 2) el.textContent = days + ' أيام متبقية';
+      else if (days === 2) el.textContent = 'يومان متبقيان';
+      else if (days === 1) el.textContent = 'آخر يوم';
+      else if (days === 0) el.textContent = 'يُغلق اليوم';
+    }
+    else if (days > 1) el.textContent = days + ' days left';
     else if (days === 1) el.textContent = 'last day';
     else if (days === 0) el.textContent = 'closes today';
     else {
-      el.textContent = 'closed';
+      el.textContent = ar ? 'أُغلق' : 'closed';
       var strip = el.closest('.deadline');
       if (strip) strip.classList.add('is-closed');
     }
@@ -93,7 +101,17 @@
         r.hidden = !show;
         if (show) n++;
       });
-      if (out) out.textContent = n + (n === 1 ? ' listing' : ' listings');
+      if (out) {
+        if (document.documentElement.lang === 'ar') {
+          out.textContent = n === 0 ? 'لا نتائج'
+            : n === 1 ? 'نتيجة واحدة'
+            : n === 2 ? 'نتيجتان'
+            : n <= 10 ? n + ' نتائج'
+            : n + ' نتيجة';
+        } else {
+          out.textContent = n + (n === 1 ? ' listing' : ' listings');
+        }
+      }
     };
     Array.prototype.forEach.call(chips, function (c) {
       c.addEventListener('click', function () {

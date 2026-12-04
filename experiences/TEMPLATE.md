@@ -1,3 +1,7 @@
+---
+no_lang: true
+---
+
 # <Program>, <year>
 
 **<Your name, or "Anonymous">** · attended <dates> · written <month year>
