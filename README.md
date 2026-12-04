@@ -137,7 +137,7 @@ Each of these is sourced in [FAQ.md](FAQ.md).
 | 👤 **Firsthand** | One participant's account, kept in [experiences/index.md](experiences/index.md) | True for that person, not a rule |
 | ⚠️ **Unconfirmed** | Reported by press or third parties, or contradicted by another official page | Indicative only. Do not plan around it |
 
-Anything unlabelled is Official. The ⚠️ Unconfirmed items right now are the Applied Mathematics School dates, which the official page has not published, and the MenaML acceptance rate in the firsthand notes, which is our own arithmetic.
+Anything unlabelled is Official. The ⚠️ items right now are the MenaML acceptance rate, which is our own arithmetic rather than a figure KAUST published; the three different VSRP durations that three official pages give; and the MEWC apply page, which still shows a deadline from 2019.
 
 ---
 
