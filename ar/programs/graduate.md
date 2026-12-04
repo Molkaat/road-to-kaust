@@ -5,7 +5,7 @@
 - التقديم: https://admissions.kaust.edu.sa/study
 - الجدول الزمني: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
 - شروط القبول: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
-- **آخر تحقّق: 3 ديسمبر 2026**
+- **آخر تحقّق: 4 ديسمبر 2026**
 
 ## الموعد النهائي
 
@@ -72,10 +72,10 @@
 >
 > **أمران منفصلان لا تخلط بينهما:**
 >
-> 1. **المقياس تغيّر.** هذا مؤكد ومصدره ETS
+> 1. **المقياس تغيّر.** هذا مؤكد ومصدره ETS. ومجاميع TOEFL iBT من 0 إلى 120 أُلغيت للاختبارات الجديدة
 > 2. **هل تغيّر مستوى KAUST المطلوب؟ غير معلن.** ما زالت صفحة [kaust.edu.sa/admissions](https://www.kaust.edu.sa/admissions/) القديمة تعرض **TOEFL iBT 81** و**IELTS 6.5**، وهي أرقام على المقياس القديم. ولم تنشر الجامعة أي مقارنة بينها وبين 5.0 الحالية، ولم تقل هل صار الشرط أصعب أم أسهل أم كما هو. لا تفترض أن 5.0 تساوي 81
 >
-> اعتمد [صفحة شروط القبول](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) كمرجع حالي. المصادر: [تحديث مقياس ETS](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html) وصفحة شروط القبول. آخر تحقّق 3 ديسمبر 2026.
+> اعتمد [صفحة شروط القبول](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) كمرجع حالي. المصادر: [تحديث مقياس ETS](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html) وصفحة شروط القبول. آخر تحقّق 4 ديسمبر 2026.
 
 - الدرجات صالحة **سنتين** من تاريخ الاختبار
 - **غير مقبول:** شهادات لغة الدراسة، وDuolingo لبرامج الدرجات، ودرجات TOEFL MyBest، وإعادة اختبار مهارة واحدة في IELTS

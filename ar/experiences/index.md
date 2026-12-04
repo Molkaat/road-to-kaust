@@ -18,16 +18,16 @@
 
 | البرنامج | ما الذي ينقص | أضف روايتك |
 |---|---|---|
-| **تدريب VSRP** | لا توجد ولا رواية واحدة. أي كلية وأي سنة | [اكتبها](../contribute/) |
-| **ماجستير أو دكتوراه** | الطلب، المقابلة، إجراءات المنحة، الوصول إلى الحرم | [اكتبها](../contribute/) |
-| **معسكر الإلكترونيات الدقيقة** | لا توجد ولا رواية | [اكتبها](../contribute/) |
-| **معسكر الفوتونيات الصيفي** | لا توجد ولا رواية | [اكتبها](../contribute/) |
-| **زيارة بحثية قصيرة** | كيف وجدت الأستاذ، وكيف كانت الإقامة | [اكتبها](../contribute/) |
-| **الحياة في الحرم** | السكن، التكاليف، التنقل، وما الذي فاجأك | [اكتبها](../contribute/) |
+| **تدريب VSRP** | لا توجد ولا رواية واحدة. أي كلية وأي سنة | [اكتبها](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform) |
+| **ماجستير أو دكتوراه** | الطلب، المقابلة، إجراءات المنحة، الوصول إلى الحرم | [اكتبها](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform) |
+| **معسكر الإلكترونيات الدقيقة** | لا توجد ولا رواية | [اكتبها](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform) |
+| **معسكر الفوتونيات الصيفي** | لا توجد ولا رواية | [اكتبها](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform) |
+| **زيارة بحثية قصيرة** | كيف وجدت الأستاذ، وكيف كانت الإقامة | [اكتبها](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform) |
+| **الحياة في الحرم** | السكن، التكاليف، التنقل، وما الذي فاجأك | [اكتبها](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform) |
 
 ## كيف تضيف واحدة
 
-لا تحتاج git. [افتح issue](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) أو [استخدم النموذج](../contribute/) واكتب بكلماتك العادية. التنسيق يُعتنى به نيابة عنك، وترى النص قبل نشره.
+لا تحتاج git. [افتح issue](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) أو [استخدم النموذج](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform) واكتب بكلماتك العادية. التنسيق يُعتنى به نيابة عنك، وترى النص قبل نشره.
 
 وإن كنت تستخدم git، انسخ [TEMPLATE.md](../../experiences/TEMPLATE.md) إلى `experiences/<البرنامج>-<السنة>-<اسمك>.md` وافتح pull request.
 

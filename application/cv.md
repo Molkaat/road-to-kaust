@@ -2,7 +2,7 @@
 
 KAUST tells you what it wants in the CV. Most applicants never read that line and submit the CV they already had.
 
-> **Official:** the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) asks for a CV with personal details, education, work experience, research and publications, and interests. How to fill those sections is judgement. **Last checked: 2 December 2026.**
+> **Official:** the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) asks for a CV with personal details, education, work experience, research and publications, and interests. How to fill those sections is judgement. **Last checked: 4 December 2026.**
 
 ## Use their five headings, in their order
 

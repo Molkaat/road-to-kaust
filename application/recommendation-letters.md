@@ -2,7 +2,7 @@
 
 The part of the application you do not write, and the part most likely to go wrong in the last week.
 
-> **Official**, from the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements): three referees for the graduate application, one faculty letter for the VSRP internship. How to approach them is judgement. **Last checked: 2 December 2026.**
+> **Official**, from the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements): three referees for the graduate application, one faculty letter for the VSRP internship. How to approach them is judgement. **Last checked: 4 December 2026.**
 
 ## The mechanics, and the trap inside them
 

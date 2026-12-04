@@ -49,7 +49,7 @@ Credit is yours to choose: your name, anonymous, or none at all.
 If you want to help but do not know where to start, any of these is genuinely useful and takes under thirty minutes:
 
 1. **Re-verify one file.** Pick a file, open every official link in it, confirm the dates still match, and update its **Last checked** line
-2. **Add a CEMSE program page.** The Photonics Summer Camp and the Applied Mathematics School currently point at the division hub rather than their own pages. Find the official page for one and link it directly
+2. **Translate a page into Arabic, or fix one.** Every page has an Arabic twin under `ar/`. If you read Arabic, read one and open an issue with anything that is clumsy, wrong, or out of date against its English source
 3. **Ask KAUST how old TOEFL scores are treated.** The scale changed in January 2026 and KAUST has not published a mapping. Email `admissions@kaust.edu.sa`, then add their answer with the date you received it
 4. **Check whether the MEWC apply page has been updated.** It currently shows a deadline from 2019
-5. **Write an experience report.** Use the [experience template](.github/ISSUE_TEMPLATE/share-experience.md). Firsthand accounts of VSRP or a degree are the biggest gap in this repo
+5. **Write an experience report.** Use the [experience form](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml). Firsthand accounts of VSRP or a degree are the biggest gap in this repo

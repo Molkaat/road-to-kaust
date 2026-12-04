@@ -6,7 +6,7 @@
 Fully funded MS, PhD, internships and research visits &mdash; for applicants in ML, CS and engineering, especially from MENA and Africa.</p>
 
 <p>
-<img src="https://img.shields.io/badge/last%20checked-3%20Dec%202026-brightgreen" alt="Last checked 3 Dec 2026">
+<img src="https://img.shields.io/badge/last%20checked-4%20Dec%202026-brightgreen" alt="Last checked 4 Dec 2026">
 <img src="https://img.shields.io/badge/open%20now-5%20listings-success" alt="5 listings open now">
 <img src="https://img.shields.io/badge/sources-official%20only-blue" alt="Official sources only">
 </p>
@@ -52,15 +52,15 @@ Fully funded MS, PhD, internships and research visits &mdash; for applicants in 
 | **MS, Fall 2027** | Bachelor's holders | Fully funded degree, 1.5 to 2 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
 | **MS/PhD, Fall 2027** | Bachelor's holders | Fully funded degree, 5.5 to 6 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
 | **PhD, Fall 2027** | Master's holders | Fully funded degree, 4 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
-| **VSRP internship** | 3rd / 4th yr bachelor's, master's | Paid internship, 2 to 6 months | Rolling, all year | 🟢 Open | [124 projects](https://admissions.kaust.edu.sa/internship/search) |
+| **VSRP internship** | 3rd / 4th yr bachelor's, master's | Paid internship, 2 to 6 months | Rolling, all year | 🟢 Open | [125 projects](https://admissions.kaust.edu.sa/internship/search) |
 | **CEMSE Visiting Student** | Undergrad and grad | Research visit, up to 6 months | Rolling, email a professor | 🟢 Open | [Faculty areas](https://cemse.kaust.edu.sa/node/7003) |
-| **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week funded school | ⚠️ Unconfirmed, official page still shows 2025 | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/amfs) |
+| **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week funded school | 2026 ran 29 Nov–3 Dec; no 2027 dates | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/amfs) |
 | **Photonics Summer Camp (PSC)** | Fresh grads, senior undergrad, master's, GPA 3.5+ | 4-week funded internship | 2026 ran 1 to 30 Jul; no 2027 dates yet | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/photonicscamp) |
 | **Microelectronics Winter Camp** | Senior undergrad, master's, recent grads, GPA 3.5+ | 6-week funded camp | Jan 2027 edition passed; next window expected ~Sep 2027 · **[tell me when it opens](https://github.com/Molkaat/road-to-kaust/issues/new?template=02-correction.yml)** | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/microelectronicscamp) |
-| **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | 2026 ran 15 Jun to 6 Aug; registration closed | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi) |
+| **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | 2026 ran 15 Jun to 6 Aug; no next dates yet | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
 
-**Last verified: 3 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
+**Last verified: 4 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
 
 ---
 
@@ -70,7 +70,7 @@ The table above collapses into four kinds of entry. Read the one that fits you.
 
 | # | Route | Who it is for | Funding | Full detail |
 |---|---|---|---|---|
-| 1 | **VSRP internship** | 3rd / 4th year bachelor's and master's students in STEM, GPA 3.5+ | USD 1,000/month, flights, housing, insurance | [programs/vsrp.md](programs/vsrp.md) |
+| 1 | **VSRP internship** | 3rd / 4th year bachelor's and master's students in STEM, GPA 3.5+ | USD 1,000/month, flights, housing, tuition | [programs/vsrp.md](programs/vsrp.md) |
 | 2 | **MS / MS-PhD / PhD** | Bachelor's or master's holders, GPA 3.0+ | KAUST Fellowship, automatic on admission | [programs/graduate.md](programs/graduate.md) |
 | 3 | **Visiting Student** | Undergrad and grad, flexible length | Depends on the faculty mentor | [programs/visiting-student.md](programs/visiting-student.md) |
 | 4 | **Schools and camps** | Varies by program | Usually fully sponsored | [programs/schools-and-camps.md](programs/schools-and-camps.md) |
@@ -164,7 +164,7 @@ Nobody has written these yet. Each one is a real hole in the guide, not a chore.
 | **A VSRP account.** There are zero. Not one person has written up the internship | Anyone who did VSRP, any division, any year | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
 | **An MS or PhD account.** Application, interview, fellowship onboarding, arriving | Any current student or alum | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
 | **The TOEFL answer.** How KAUST treats scores from before the January 2026 scale change. Their own pages do not say | Anyone willing to email admissions and paste the reply | [Take it on](https://github.com/Molkaat/road-to-kaust/issues/4) |
-| **The AMS 2027 dates.** The official page still advertises the 2025 edition | Anyone who can get CEMSE to confirm | [Take it on](https://github.com/Molkaat/road-to-kaust/issues/2) |
+| **The AMS 2027 dates.** The 2026 edition is over and no 2027 dates are published | Anyone who can get CEMSE to confirm | [Take it on](https://github.com/Molkaat/road-to-kaust/issues/new?template=02-correction.yml) |
 | **Life after you arrive.** Housing, costs, transport, what surprised you | Anyone who has lived on campus | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
 
 No GitHub account needed. [Use the form](https://docs.google.com/forms/d/e/1FAIpQLSdt19uPAbw7nN_CZ6rNCfBbxqVso9L3-qD54DRmdzIOP3w1UQ/viewform), it takes two minutes.

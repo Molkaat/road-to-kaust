@@ -318,7 +318,7 @@ pre code{background:none;padding:0}
   border:1px solid var(--line2);border-radius:var(--r-pill);padding:7px 15px;cursor:pointer;
   transition:border-color .15s,color .15s,background .15s}
 .chip:hover{color:var(--fg);border-color:var(--link)}
-.chip.on{background:var(--cta);border-color:var(--cta);color:var(--cta-ink)}
+.chip.on,.section.alt .chip.on{background:var(--cta);border-color:var(--cta);color:var(--cta-ink)}
 .fcount{font-size:13px;color:var(--dim);margin-left:4px}
 tr[hidden]{display:none}
 .ics{font-size:12.5px;font-weight:600;margin-left:8px;white-space:nowrap}

@@ -2,7 +2,7 @@
 
 **KAUST asks for about 750 words.** That is short. It is roughly one page, and it is the only place in the application where you decide what the committee thinks about.
 
-> The 750-word requirement and the application contents are official, from the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements). Everything below about **how** to use those words is judgement, not KAUST policy. **Last checked: 2 December 2026.**
+> The 750-word requirement and the application contents are official, from the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements). Everything below about **how** to use those words is judgement, not KAUST policy. **Last checked: 4 December 2026.**
 
 ## Understand who is reading it
 

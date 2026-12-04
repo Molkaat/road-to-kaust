@@ -5,7 +5,7 @@
 - Apply: https://admissions.kaust.edu.sa/study
 - Timelines: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
 - Entry requirements: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
-- **Last checked: 3 December 2026**
+- **Last checked: 4 December 2026**
 
 ## Deadline
 
@@ -77,7 +77,7 @@ Students with external sponsorship or a full scholarship that already pays a mon
 >
 > Use the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) as the current requirement. If you hold an old-scale score, ask `admissions@kaust.edu.sa` whether it clears the bar rather than converting it yourself.
 >
-> Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 2 December 2026.
+> Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 4 December 2026.
 
 - Scores valid **2 years** from the test date
 - **Not accepted:** Medium of Instruction certificates, Duolingo (for degree programs), TOEFL MyBest scores, IELTS One Skill Retake

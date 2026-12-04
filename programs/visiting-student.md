@@ -4,7 +4,7 @@
 
 - CEMSE page: https://cemse.kaust.edu.sa/node/7003
 - General research programs page: https://admissions.kaust.edu.sa/research-program.html
-- **Last checked: 1 December 2026**
+- **Last checked: 4 December 2026**
 
 ## Two things that are easy to confuse
 
@@ -21,7 +21,7 @@ Acceptance into the CEMSE visiting student program depends on **faculty availabi
 
 KAUST's own research programs page names this the **Visiting Student (VS) Program** and describes the timeframe as a few days to several months, with the instruction to contact the faculty member you want to work with.
 
-> ⚠️ **Two official pages give different VSRP durations.** The current [internships page](https://admissions.kaust.edu.sa/study/internships) says **2 to 6 months**. The older [research programs page](https://admissions.kaust.edu.sa/research-program.html) says **4 to 6 months** and also mentions academic credit, which the current page does not. Treat the internships page as current, since it is the one tied to the live application system. Checked 1 December 2026.
+> ⚠️ **Three official pages give three different VSRP durations.** The current [internships page](https://admissions.kaust.edu.sa/study/internships) says **2 to 6 months**. The [CEMSE page](https://cemse.kaust.edu.sa/node/7003) calls it "a three-to-six-month research internship". The older [research programs page](https://admissions.kaust.edu.sa/research-program.html) says **4 to 6 months** and also mentions academic credit, which the current page does not. Treat the internships page as current, since it is the one tied to the live application system. Checked 4 December 2026.
 
 ## How to actually do it
 

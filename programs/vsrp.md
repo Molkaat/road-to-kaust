@@ -4,7 +4,7 @@
 
 - Official page: https://admissions.kaust.edu.sa/study/internships
 - Project search: https://admissions.kaust.edu.sa/internship/search
-- **Last checked: 3 December 2026**
+- **Last checked: 4 December 2026**
 
 ## Who can apply
 
@@ -21,7 +21,6 @@
 - **USD 1,000 per month** stipend
 - Airfare to KAUST and back
 - Private bedroom and bathroom on campus
-- Health insurance
 - Tuition and access to the Core Labs and research facilities
 - Social and cultural activities
 
@@ -42,7 +41,7 @@
 
 ## How to apply
 
-1. Browse the active projects at https://admissions.kaust.edu.sa/internship/search (124 projects listed as of 1 December 2026, filterable by division, program and faculty name, so filter to **CEMSE** for AI, CS and ECE)
+1. Browse the active projects at https://admissions.kaust.edu.sa/internship/search (125 projects listed as of 4 December 2026, filterable by division, program and faculty name, so filter to **CEMSE** for AI, CS and ECE)
 2. Pick a project and use its **Apply** button
 3. You can submit **only one application at a time**. There is no application fee
 4. Track your recommender's letter status in the portal

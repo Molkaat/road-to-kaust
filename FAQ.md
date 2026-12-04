@@ -1,7 +1,7 @@
 # FAQ
 
 Common questions about applying to KAUST, each answered with its official source.
-**Last checked: 2 December 2026.**
+**Last checked: 4 December 2026.**
 
 ---
 
@@ -15,9 +15,11 @@ Source: https://admissions.kaust.edu.sa/info-and-contact/faqs
 
 **What does the Fellowship cover?**
 Full tuition and bench fees, on-campus accommodation, health insurance, relocation support, and a living allowance. KAUST says students spend about USD 1,320 per month on average and the stipend more than covers it.
+Source: https://admissions.kaust.edu.sa/about-kaust/cost-of-living
 
 **Does it cost anything to apply?**
-No. There is no application fee.
+No. There is no application fee, for degree programs or for internships.
+Source: https://www.kaust.edu.sa/en/study/admissions-faqs
 
 **Do I need the GRE?**
 No. The GRE and PGAT are both optional. A strong score can help but is not required. GRE scores are valid 5 years.
