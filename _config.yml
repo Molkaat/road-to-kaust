@@ -98,7 +98,7 @@ defaults:
   - scope: {path: "ar"}
     values:
       lang: ar
-      dir: rtl
+      rtl: true
   - scope: {path: "ar/FAQ.md"}
     values:
       title: "أسئلة شائعة عن التقديم في KAUST"

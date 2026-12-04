@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'en' }}" dir="{{ page.dir | default: 'ltr' }}" data-theme="dark">
+<html lang="{{ page.lang | default: 'en' }}" dir="{% if page.rtl %}rtl{% else %}ltr{% endif %}" data-theme="dark">
 <head>{% include head.html %}</head>
 <body class="is-home">
 {% include header.html %}
