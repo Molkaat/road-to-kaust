@@ -35,6 +35,9 @@ defaults:
     values:
       layout: default
 
+include:
+  - google229c602f55dc5395.html   # Search Console ownership proof; must stay served
+
 exclude:
   - .github/
   - "*.zip"
