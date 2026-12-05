@@ -10,9 +10,21 @@
 
 - Undergraduates entering **at least their 3rd year**, and **master's** students, in a STEM field
 - Minimum **GPA 3.5 / 4.0** or equivalent (note: this is higher than the graduate programs, which ask 3.0)
-- Proof of English proficiency. Accepted: IELTS, TOEFL, PTE Academic, Cambridge C1/C2, **Duolingo** (Duolingo is accepted for visiting students but not for the degree programs)
-- Not required if your degree was earned through in-person study in the US, Canada, UK, Ireland, Australia or New Zealand
+- Proof of English proficiency (scores in the table below)
+- No test is required if your degree was earned through in-person study at an accredited institution in the US, Canada, UK, Ireland, Australia or New Zealand
 - Recent graduates are eligible if you finish your degree within **one year** of the internship start date
+
+| Test | Overall | Each section |
+|---|---|---|
+| IELTS | 6.5 | 6 |
+| TOEFL | 4.5 | 4 |
+| PTE Academic | 64 | 61 |
+| Cambridge C1 Advanced / C2 Proficiency | 176 | 169 |
+| **Duolingo** | **110** | **100** |
+
+**Duolingo is accepted here but not for the degree programs**, and it is far cheaper than IELTS. Better still: *"If you do not meet these requirements, we will provide you with a Duolingo test token to take the exam."* So the test is not a reason to skip this route.
+
+You can also submit the application without a score at all. KAUST only asks for results if your application succeeds.
 
 **Not eligible:** PhD candidates, current KAUST students, KAUST alumni.
 
