@@ -28,6 +28,8 @@
 <link rel="preload" href="{{ '/assets/css/style.css' | relative_url }}?v=20261205" as="style">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261205">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/favicon-96.png' | relative_url }}" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
 <script>/* set theme before paint, so there is no flash of the wrong mode */
 (function(){try{var t=localStorage.getItem('rtk-theme');if(!t){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 {% if page.url contains 'FAQ' %}{% include faq-schema.html %}{% endif %}
