@@ -183,7 +183,7 @@ No GitHub account needed. [Use the form](https://docs.google.com/forms/d/e/1FAIp
 
 This repository is **not affiliated with, endorsed by, or produced by KAUST**. It is maintained by [Molka Trabelsi](https://github.com/Molkaat), PhD researcher at IETR, Université de Rennes, who is not a KAUST student or employee. Everything here is either linked to an official KAUST source or clearly marked as personal experience. Confirm any date with the official page or with `admissions@kaust.edu.sa` before relying on it.
 
-Content licensed [CC BY 4.0](LICENSE).
+Content (text, guides, experiences) licensed [CC BY 4.0](LICENSE). Code and design (`assets/`, `_layouts/`, `_includes/`) licensed [MIT](LICENSE-CODE).
 
 <div align="center">
 <p><strong>If this saved you time, star the repo so other students find it.</strong></p>
