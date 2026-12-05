@@ -53,3 +53,14 @@ If you want to help but do not know where to start, any of these is genuinely us
 3. **Ask KAUST how old TOEFL scores are treated.** The scale changed in January 2026 and KAUST has not published a mapping. Email `admissions@kaust.edu.sa`, then add their answer with the date you received it
 4. **Check whether the MEWC apply page has been updated.** It currently shows a deadline from 2019
 5. **Write an experience report.** Use the [experience form](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml). Firsthand accounts of VSRP or a degree are the biggest gap in this repo
+
+## For maintainers: the search index
+
+The search box reads `assets/search-index.json`, a plain-text copy of every page. It is rebuilt from a built copy of the site, so after changing any page run:
+
+```
+bundle exec jekyll build
+python3 assets/make_search_index.py _site
+```
+
+Commit the updated JSON with the page change. Nothing else is needed: search runs in the visitor's browser, with no server, key or tracking.

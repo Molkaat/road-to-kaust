@@ -66,3 +66,16 @@
 {% endif %}
   </div>
 </footer>
+
+<div class="sdlg" id="search" role="dialog" aria-modal="true" aria-label="{% if page.lang == 'ar' %}بحث في الدليل{% else %}Search the guide{% endif %}" hidden>
+  <div class="sbox">
+    <div class="sin">
+      <input id="sq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+        placeholder="{% if page.lang == 'ar' %}ابحث، مثلاً: IELTS أو الموعد النهائي أو VSRP{% else %}Search the guide, e.g. IELTS, deadline, VSRP{% endif %}"
+        aria-label="{% if page.lang == 'ar' %}ابحث في الدليل{% else %}Search the guide{% endif %}">
+      <button class="sclose" type="button" aria-label="{% if page.lang == 'ar' %}إغلاق{% else %}Close{% endif %}">Esc</button>
+    </div>
+    <p class="shint" id="shint" role="status" aria-live="polite"></p>
+    <ul class="sres" id="sres"></ul>
+  </div>
+</div>
