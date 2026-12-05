@@ -413,16 +413,18 @@ tr[hidden]{display:none}
 }
 
 /* Star prompt at the end of the contribute page */
-.starbox{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:var(--s3);
+.starbox,.sharebox{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:var(--s3);
   background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);padding:var(--s3) var(--s4);box-shadow:var(--lift)}
-.starbox h2{margin:0 0 4px;font-size:21px;letter-spacing:-.01em}
-.starbox p{margin:0;color:var(--mut);font-size:15px;max-width:62ch}
+.starbox h2,.sharebox .sh-t{margin:0 0 4px;font-size:21px;font-weight:650;letter-spacing:-.01em;color:var(--fg)}
+.starbox p,.sharebox p{margin:0;color:var(--mut);font-size:15px;max-width:62ch}
+.sharebox{margin:var(--s5) 0}
+.sharebox p.sh-t{color:var(--fg);font-size:21px}
 .star-big{width:38px;height:38px;flex:none;fill:none;stroke:var(--amber);stroke-width:1.5;stroke-linejoin:round}
-.starbox .btn{white-space:nowrap}
+.starbox .btn,.sharebox .btn{white-space:nowrap}
 .starbox .stars{margin-inline-start:9px;background:rgba(0,0,0,.14);color:inherit}
 @media (max-width:760px){
-  .starbox{grid-template-columns:1fr;text-align:center;justify-items:center;gap:var(--s2);padding:var(--s3)}
-  .starbox p{font-size:14.5px}
+  .starbox,.sharebox{grid-template-columns:1fr;text-align:center;justify-items:center;gap:var(--s2);padding:var(--s3)}
+  .starbox p,.sharebox p{font-size:14.5px}
 }
 
 /* ---------- search ---------- */
