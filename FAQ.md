@@ -34,6 +34,10 @@ Yes, you can submit the application, but you must meet the minimum before you en
 **What English score do I actually need?**
 TOEFL iBT 5.0 overall with 4.5 per section, or IELTS 7.0 overall with 6.5 per section.
 
+**Can PhD applicants be admitted with a lower English score?**
+Yes, conditionally. PhD applicants and Saudi nationals with at least IELTS 6.5 overall and 6 per section, TOEFL iBT 4.5 and 4, PTE Academic 64 and 61, or Cambridge 176 and 169 may still be admitted if they take the Academic English Language Communication Course (AELC) in their first semester at KAUST.
+Source: https://admissions.kaust.edu.sa/admission-requirment.html
+
 **Why is the TOEFL requirement only "5"?**
 Because the scale changed. ETS replaced the 0 to 120 TOEFL iBT total with a 1 to 6 scale for tests taken on or after 21 January 2026, so 5.0 out of 6 is the current requirement, not a typo. Scores from before that date stay on the 0 to 120 scale and remain valid for two years.
 

@@ -82,7 +82,7 @@ Students with external sponsorship or a full scholarship that already pays a mon
 - Scores valid **2 years** from the test date
 - **Not accepted:** Medium of Instruction certificates, Duolingo (for degree programs), TOEFL MyBest scores, IELTS One Skill Retake
 - **Waiver:** an in-person degree from an accredited institution in the US, Canada, UK, Ireland, Australia or New Zealand. Distance learning, branch campuses, satellite campuses and joint programs do not qualify
-- **Conditional admission** exists for Saudi nationals and PhD applicants with lower scores (**TOEFL iBT 4.5 overall / 4.0 per section**, IELTS 6.5 / 6.0, PTE 64 / 61, Cambridge 176 / 169), with a mandatory Academic English Language Communication Course in the first semester
+- **Conditional admission:** Saudi nationals and PhD applicants with lower scores may still be admitted if they take the Academic English Language Communication Course (AELC) in their first semester. Minimums: **IELTS 6.5 overall / 6 per section, TOEFL iBT 4.5 / 4, PTE 64 / 61, Cambridge 176 / 169** ([source](https://admissions.kaust.edu.sa/admission-requirment.html))
 - You may apply **without** a score, but you must meet the minimum before enrolment. KAUST does not pay for your test and the Fellowship does not cover it
 
 ## Documents
