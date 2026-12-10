@@ -6,7 +6,7 @@
 Fully funded MS, PhD, internships and research visits &mdash; for applicants in ML, CS and engineering, especially from MENA and Africa.</p>
 
 <p>
-<img src="https://img.shields.io/badge/last%20checked-4%20Dec%202026-brightgreen" alt="Last checked 4 Dec 2026">
+<img src="https://img.shields.io/badge/last%20checked-10%20Dec%202026-brightgreen" alt="Last checked 10 Dec 2026">
 <img src="https://img.shields.io/badge/open%20now-5%20listings-success" alt="5 listings open now">
 <img src="https://img.shields.io/badge/sources-official%20only-blue" alt="Official sources only">
 </p>
@@ -52,7 +52,7 @@ Fully funded MS, PhD, internships and research visits &mdash; for applicants in 
 | **MS, Fall 2027** | Bachelor's holders | Fully funded degree, 1.5 to 2 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
 | **MS/PhD, Fall 2027** | Bachelor's holders | Fully funded degree, 5.5 to 6 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
 | **PhD, Fall 2027** | Master's holders | Fully funded degree, 4 yrs | **3 Jan 2027** | 🟢 Open | [Apply](https://admissions.kaust.edu.sa/study) |
-| **VSRP internship** | 3rd / 4th yr bachelor's, master's | Paid internship, 2 to 6 months | Rolling, all year | 🟢 Open | [125 projects](https://admissions.kaust.edu.sa/internship/search) |
+| **VSRP internship** | 3rd / 4th yr bachelor's, master's | Paid internship, 2 to 6 months | Rolling, all year | 🟢 Open | [126 projects](https://admissions.kaust.edu.sa/internship/search) |
 | **CEMSE Visiting Student** | Undergrad and grad | Research visit, up to 6 months | Rolling, email a professor | 🟢 Open | [Faculty areas](https://cemse.kaust.edu.sa/node/7003) |
 | **Applied Mathematics School (AMS)** | Undergrad, master's | 1-week funded school | 2026 ran 29 Nov–3 Dec; no 2027 dates | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/amfs) |
 | **Photonics Summer Camp (PSC)** | Fresh grads, senior undergrad, master's, GPA 3.5+ | 4-week funded internship | 2026 ran 1 to 30 Jul; no 2027 dates yet | 🟡 Watch | [Program page](https://cemse.kaust.edu.sa/photonicscamp) |
@@ -60,7 +60,7 @@ Fully funded MS, PhD, internships and research visits &mdash; for applicants in 
 | **Saudi Summer Internship (SSI)** | **Saudi nationals only** | 6 to 10 week internship | 2026 ran 15 Jun to 6 Aug; no next dates yet | 🔴 Closed | [Program page](https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi) |
 | **PhD, Spring 2027** | Master's holders | Fully funded degree | 27 Sep 2026 | 🔴 Closed | next intake Fall 2027 |
 
-**Last verified: 4 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
+**Last verified: 10 December 2026.** Something stale? [Open an issue](https://github.com/Molkaat/road-to-kaust/issues/new/choose).
 
 ---
 

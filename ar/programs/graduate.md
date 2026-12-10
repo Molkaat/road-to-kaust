@@ -5,7 +5,7 @@
 - التقديم: https://admissions.kaust.edu.sa/study
 - الجدول الزمني: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
 - شروط القبول: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
-- **آخر تحقّق: 4 ديسمبر 2026**
+- **آخر تحقّق: 10 ديسمبر 2026**
 
 ## الموعد النهائي
 
@@ -27,6 +27,31 @@
 الماجستير **المهني** لا يُعامل كمعادل لدخول الدكتوراه، ويجب الإفصاح عنه.
 
 إذا كان معك بكالوريوس وتريد الدكتوراه، فمسارك هو **ماجستير/دكتوراه** وليس الدكتوراه المستقلة.
+
+## البرامج التي يمكن التقديم عليها
+
+البرامج الستة عشر للدرجات العلمية في [صفحة الدراسة](https://admissions.kaust.edu.sa/study) في KAUST، مع الفصل الذي يقبل فيه كل مسار لعام 2027. **غير متاح** تعني أن هذا المسار غير مطروح في ذلك البرنامج.
+
+| البرنامج | ماجستير | ماجستير/دكتوراه | دكتوراه |
+|---|---|---|---|
+| Applied Mathematics and Computational Science | خريف | خريف | ربيع وخريف |
+| Applied Physics | خريف | غير متاح | ربيع وخريف |
+| Life Sciences and Bioengineering | خريف | غير متاح | ربيع وخريف |
+| Chemical Engineering | خريف | خريف | ربيع وخريف |
+| Chemistry | خريف | خريف | ربيع وخريف |
+| Computer Science | خريف | خريف | ربيع وخريف |
+| Earth Science and Engineering | خريف | غير متاح | ربيع وخريف |
+| Electrical and Computer Engineering | خريف | خريف | ربيع وخريف |
+| Energy Resources and Petroleum Engineering | خريف | غير متاح | ربيع وخريف |
+| Environmental Science and Engineering | خريف | غير متاح | ربيع وخريف |
+| Marine Science | خريف | غير متاح | ربيع وخريف |
+| Material Science and Engineering | خريف | غير متاح | ربيع وخريف |
+| Mechanical Engineering | خريف | خريف | ربيع وخريف |
+| Crop Science and Biotechnology | خريف | خريف | خريف فقط |
+| Statistics | خريف | خريف | ربيع وخريف |
+| Technology Innovation and Entrepreneurship | خريف | غير متاح | غير متاح |
+
+لا توجد في القائمة شهادة في الأعمال أو الإدارة أو المالية. أقربها Technology Innovation and Entrepreneurship، وهو للماجستير فقط.
 
 ## التمويل: منحة KAUST
 
@@ -75,7 +100,7 @@
 > 1. **المقياس تغيّر.** هذا مؤكد ومصدره ETS. ومجاميع TOEFL iBT من 0 إلى 120 أُلغيت للاختبارات الجديدة
 > 2. **هل تغيّر مستوى KAUST المطلوب؟ غير معلن.** ما زالت صفحة [kaust.edu.sa/admissions](https://www.kaust.edu.sa/admissions/) القديمة تعرض **TOEFL iBT 81** و**IELTS 6.5**، وهي أرقام على المقياس القديم. ولم تنشر الجامعة أي مقارنة بينها وبين 5.0 الحالية، ولم تقل هل صار الشرط أصعب أم أسهل أم كما هو. لا تفترض أن 5.0 تساوي 81
 >
-> اعتمد [صفحة شروط القبول](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) كمرجع حالي. المصادر: [تحديث مقياس ETS](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html) وصفحة شروط القبول. آخر تحقّق 4 ديسمبر 2026.
+> اعتمد [صفحة شروط القبول](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) كمرجع حالي. المصادر: [تحديث مقياس ETS](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html) وصفحة شروط القبول. آخر تحقّق 10 ديسمبر 2026.
 
 - الدرجات صالحة **سنتين** من تاريخ الاختبار
 - **غير مقبول:** شهادات لغة الدراسة، وDuolingo لبرامج الدرجات، ودرجات TOEFL MyBest، وإعادة اختبار مهارة واحدة في IELTS

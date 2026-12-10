@@ -1,7 +1,7 @@
 # FAQ
 
 Common questions about applying to KAUST, each answered with its official source.
-**Last checked: 4 December 2026.**
+**Last checked: 10 December 2026.**
 
 ---
 
@@ -65,6 +65,12 @@ No. One application at a time, and one program per year. If you are not admitted
 
 **I have a bachelor's and I want a PhD. What do I apply to?**
 MS/PhD, the combined pathway, around 5.5 to 6 years. You continue to the PhD without reapplying if you meet the progression requirements. The standalone PhD requires a relevant master's degree.
+
+**Does KAUST offer a degree in business?**
+Not according to its official program list. KAUST's study page lists 16 degree programs in science, engineering and mathematics, and none is in business, management or finance. The closest is the MS in Technology Innovation and Entrepreneurship, which is MS only, with no PhD. Source: https://admissions.kaust.edu.sa/study
+
+**Is there an age limit?**
+You must be at least 18 on entry. The entry requirements page sets no upper age limit, and the internships page states none for VSRP. Source: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
 
 **Can PhD students do an internship there?**
 Not through VSRP, which excludes PhD candidates, current KAUST students and KAUST alumni. The CEMSE visiting student route, where you email a professor, is the one to try.

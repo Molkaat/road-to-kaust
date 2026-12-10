@@ -5,7 +5,7 @@
 - Apply: https://admissions.kaust.edu.sa/study
 - Timelines: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
 - Entry requirements: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
-- **Last checked: 4 December 2026**
+- **Last checked: 10 December 2026**
 
 ## Deadline
 
@@ -27,6 +27,31 @@ MS is offered for **Fall entry only**. PhD has both Spring and Fall intakes. Dat
 A **professional** master's degree is not treated as equivalent for PhD entry and must be declared.
 
 If you have a bachelor's and want a PhD, **MS/PhD is your route**, not the standalone PhD.
+
+## Programs you can apply to
+
+The 16 degree programs on KAUST's [study page](https://admissions.kaust.edu.sa/study), with the intake each track accepts for 2027. **N/A** means that track is not offered in that program.
+
+| Program | MS | MS/PhD | PhD |
+|---|---|---|---|
+| Applied Mathematics and Computational Science | Fall | Fall | Spring and Fall |
+| Applied Physics | Fall | N/A | Spring and Fall |
+| Life Sciences and Bioengineering | Fall | N/A | Spring and Fall |
+| Chemical Engineering | Fall | Fall | Spring and Fall |
+| Chemistry | Fall | Fall | Spring and Fall |
+| Computer Science | Fall | Fall | Spring and Fall |
+| Earth Science and Engineering | Fall | N/A | Spring and Fall |
+| Electrical and Computer Engineering | Fall | Fall | Spring and Fall |
+| Energy Resources and Petroleum Engineering | Fall | N/A | Spring and Fall |
+| Environmental Science and Engineering | Fall | N/A | Spring and Fall |
+| Marine Science | Fall | N/A | Spring and Fall |
+| Material Science and Engineering | Fall | N/A | Spring and Fall |
+| Mechanical Engineering | Fall | Fall | Spring and Fall |
+| Crop Science and Biotechnology | Fall | Fall | Fall only |
+| Statistics | Fall | Fall | Spring and Fall |
+| Technology Innovation and Entrepreneurship | Fall | N/A | N/A |
+
+There is no business, management or finance degree on the list. The closest is Technology Innovation and Entrepreneurship, which is MS only.
 
 ## Funding: the KAUST Fellowship
 
@@ -77,7 +102,7 @@ Students with external sponsorship or a full scholarship that already pays a mon
 >
 > Use the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) as the current requirement. If you hold an old-scale score, ask `admissions@kaust.edu.sa` whether it clears the bar rather than converting it yourself.
 >
-> Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 4 December 2026.
+> Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 10 December 2026.
 
 - Scores valid **2 years** from the test date
 - **Not accepted:** Medium of Instruction certificates, Duolingo (for degree programs), TOEFL MyBest scores, IELTS One Skill Retake

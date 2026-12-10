@@ -4,7 +4,7 @@
 
 - Official page: https://admissions.kaust.edu.sa/study/internships
 - Project search: https://admissions.kaust.edu.sa/internship/search
-- **Last checked: 4 December 2026**
+- **Last checked: 10 December 2026**
 
 ## Who can apply
 
@@ -53,7 +53,7 @@ You can also submit the application without a score at all. KAUST only asks for 
 
 ## How to apply
 
-1. Browse the active projects at https://admissions.kaust.edu.sa/internship/search (125 projects listed as of 4 December 2026, filterable by division, program and faculty name, so filter to **CEMSE** for AI, CS and ECE)
+1. Browse the active projects at https://admissions.kaust.edu.sa/internship/search (126 projects listed as of 10 December 2026, filterable by division, program and faculty name, so filter to **CEMSE** for AI, CS and ECE)
 2. Pick a project and use its **Apply** button
 3. You can submit **only one application at a time**. There is no application fee
 4. Track your recommender's letter status in the portal
