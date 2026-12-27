@@ -2,7 +2,7 @@
 
 **The cheapest way to get on campus and meet people.** A week at KAUST that turns into contacts, and sometimes into a VSRP or a PhD application.
 
-**Last checked: 10 December 2026**
+**Last checked: 27 December 2026**
 
 ---
 
@@ -19,7 +19,7 @@ Run by the CEMSE division: https://cemse.kaust.edu.sa/node/7003
 
 MEWC explicitly excludes currently enrolled KAUST students, KAUST alumni, and anyone currently in or already holding a PhD.
 
-> ⚠️ **Careful with the MEWC application page.** The [apply page](https://cemse.kaust.edu.sa/microelectronicscamp/apply) still displays a deadline of 1 October 2019, which is clearly out of date. Treat the [main program page](https://cemse.kaust.edu.sa/microelectronicscamp) as the current source and contact the division rather than trusting the date on the apply page. Checked 10 December 2026.
+> ⚠️ **Careful with the MEWC application page.** The [apply page](https://cemse.kaust.edu.sa/microelectronicscamp/apply) still displays a deadline of 1 October 2019, which is clearly out of date. Treat the [main program page](https://cemse.kaust.edu.sa/microelectronicscamp) as the current source and contact the division rather than trusting the date on the apply page. Checked 27 December 2026.
 
 ---
 

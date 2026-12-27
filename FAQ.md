@@ -1,7 +1,7 @@
 # FAQ
 
 Common questions about applying to KAUST, each answered with its official source.
-**Last checked: 10 December 2026.**
+**Last checked: 27 December 2026.**
 
 ---
 

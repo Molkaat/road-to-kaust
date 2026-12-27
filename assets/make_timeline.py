@@ -48,7 +48,7 @@ row("VSRP internship","3rd/4th yr BSc, MSc",lambda yy: bar(t0,t1,yy,GREEN,"OPEN 
 row("Visiting student","undergrad and grad",lambda yy: bar(t0,t1,yy,GREEN,"ROLLING, you email a professor"))
 def g(yy):
     bar(date(2026,9,28),date(2027,1,3),yy,AMBER,"APPLICATIONS OPEN")
-    mark(date(2027,1,3),yy,"deadline 3 Jan",AMBER,0); mark(date(2027,2,25),yy,"decisions 25 Feb",BLUE,1)
+    mark(date(2027,1,3),yy,"deadline 3 Jan",AMBER,0); mark(date(2027,3,17),yy,"decisions 17 Mar",BLUE,1)
     mark(date(2027,8,29),yy,"semester starts 29 Aug",BLUE,0)
 row("MS / MS-PhD / PhD","Fall 2027 intake",g)
 def s(yy):
@@ -58,6 +58,6 @@ def c(yy):
     bar(date(2027,1,4),date(2027,2,11),yy,BLUE,"CAMP RUNS")
     mark(date(2026,9,15),yy,"applications opened ~Sep",GREY,0)
 row("Microelectronics camp","6 weeks, GPA 3.5+",c)
-d.text((70,H-58),"All dates from official KAUST pages. Verified 3 December 2026.",font=f(22),fill=MUT)
+d.text((70,H-58),"All dates from official KAUST pages. Verified 27 December 2026.",font=f(22),fill=MUT)
 s2="github.com/Molkaat/road-to-kaust"; d.text((W-80-tw(s2,f(22,True)),H-58),s2,font=f(22,True),fill=ACCENT)
 img.save(OUT,"PNG",optimize=True); print("saved",OUT)

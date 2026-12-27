@@ -5,13 +5,13 @@
 - Apply: https://admissions.kaust.edu.sa/study
 - Timelines: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
 - Entry requirements: https://admissions.kaust.edu.sa/how-to-apply/entry-requirements
-- **Last checked: 10 December 2026**
+- **Last checked: 27 December 2026**
 
 ## Deadline
 
 | Intake | Programs | Opens | Deadline | Decisions | Starts |
 |---|---|---|---|---|---|
-| Fall 2027 | MS, MS/PhD, PhD | 28 Sep 2026 | **3 Jan 2027** | 25 Feb 2027 | 29 Aug 2027 |
+| Fall 2027 | MS, MS/PhD, PhD | 28 Sep 2026 | **3 Jan 2027** | 17 Mar 2027 | 29 Aug 2027 |
 | Spring 2027 | PhD only | closed | 27 Sep 2026 | 19 Nov 2026 | 17 Jan 2027 |
 
 MS is offered for **Fall entry only**. PhD has both Spring and Fall intakes. Dates are tentative per KAUST and can shift with application volume.
@@ -102,7 +102,7 @@ Students with external sponsorship or a full scholarship that already pays a mon
 >
 > Use the [entry requirements page](https://admissions.kaust.edu.sa/how-to-apply/entry-requirements) as the current requirement. If you hold an old-scale score, ask `admissions@kaust.edu.sa` whether it clears the bar rather than converting it yourself.
 >
-> Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 10 December 2026.
+> Sources: [ETS score scale update](https://www.ets.org/toefl/institutions/ibt/score-scale-update.html), KAUST entry requirements. Checked 27 December 2026.
 
 - Scores valid **2 years** from the test date
 - **Not accepted:** Medium of Instruction certificates, Duolingo (for degree programs), TOEFL MyBest scores, IELTS One Skill Retake
