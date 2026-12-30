@@ -9,6 +9,7 @@ Official facts live in the programs pages: [graduate](../programs/graduate.md), 
 | Program | When | Who | Account |
 |---|---|---|---|
 | MenaML Winter School, at KAUST | Jan 2026 | Molka Trabelsi | [Read](menaml-2026-molka.md) |
+| MS/PhD admission, after a first internship attempt | 2026 | Anonymous, a KAUST MS/PhD student | [Read](ms-phd-2026-anonymous.md) |
 
 ## Wanted
 
@@ -17,7 +18,7 @@ These are empty. If one of them is you, it is the single most useful thing you c
 | Program | Still needed | Add yours |
 |---|---|---|
 | **VSRP internship** | No account at all. CEMSE, BESE or PSE, any year | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
-| **MS or PhD** | Application, interview, fellowship onboarding, arriving on campus | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
+| **MS or PhD** | Interview, fellowship onboarding, arriving on campus, daily life as a student | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
 | **Microelectronics Winter Camp** | No account at all | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
 | **Photonics Summer Camp** | No account at all | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
 | **Short research visit** | How you found the professor, what the stay was like | [Write it](https://github.com/Molkaat/road-to-kaust/issues/new?template=01-experience.yml) |
